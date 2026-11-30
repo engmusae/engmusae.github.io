@@ -1,0 +1,795 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>정은서 · AI 서비스 기획 포트폴리오</title>
+<meta name="description" content="사용자의 문제를 정의하고, AI로 풀 수 있는지 프로토타입으로 검증하는 서비스 기획자 정은서의 포트폴리오입니다.">
+<style>
+@font-face{font-family:P;src:url(fonts/Pretendard-Regular.woff2);font-weight:400}
+@font-face{font-family:P;src:url(fonts/Pretendard-Medium.woff2);font-weight:500}
+@font-face{font-family:P;src:url(fonts/Pretendard-SemiBold.woff2);font-weight:600}
+@font-face{font-family:P;src:url(fonts/Pretendard-Bold.woff2);font-weight:700}
+@font-face{font-family:P;src:url(fonts/Pretendard-ExtraBold.woff2);font-weight:800}
+@page{size:297mm 210mm;margin:0}
+:root{--ink:#121722;--sub:#4a5263;--mute:#8a92a3;--line:#e3e7ef;--soft:#f4f6fb;--acc:#3552f2;--acc2:#e9edff;--ok:#0f8a6a;--warm:#f25c3b}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#fff}
+body{font-family:P,sans-serif;color:var(--ink);font-size:9.2pt;line-height:1.55;letter-spacing:-0.01em;-webkit-print-color-adjust:exact;print-color-adjust:exact;word-break:keep-all}
+.page{width:297mm;height:210mm;padding:15mm 17mm 13mm;position:relative;overflow:hidden;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto}
+.page > :not(.foot){zoom:var(--z,1)}
+.foot{position:absolute;left:17mm;right:17mm;bottom:7.5mm;display:flex;justify-content:space-between;font-size:7pt;color:var(--mute);letter-spacing:.02em}
+.kick{font-size:8pt;font-weight:700;color:var(--acc);letter-spacing:.08em;text-transform:uppercase}
+h1{font-size:20pt;font-weight:800;line-height:1.25;letter-spacing:-0.03em}
+h2{font-size:11pt;font-weight:700;margin-bottom:2mm}
+h3{font-size:9.6pt;font-weight:700;margin-bottom:1.2mm}
+.lead{font-size:10.5pt;color:var(--sub);margin-top:2mm;font-weight:500}
+.meta{display:flex;flex-wrap:wrap;gap:1.6mm;margin-top:3mm}
+.tag{font-size:7.4pt;font-weight:600;padding:.6mm 2.2mm;border-radius:10mm;background:var(--soft);color:var(--sub);white-space:nowrap}
+.tag.a{background:var(--acc2);color:var(--acc)}
+.grid{display:grid;gap:6mm}
+.g2{grid-template-columns:1fr 1fr}
+.g3{grid-template-columns:1fr 1fr 1fr}
+.g55{grid-template-columns:1.1fr .9fr}
+.card{background:var(--soft);border-radius:3mm;padding:4.5mm 5mm}
+.card.line{background:#fff;border:1px solid var(--line)}
+ul.b{list-style:none}
+ul.b li{position:relative;padding-left:3.4mm;margin-bottom:1.1mm}
+ul.b li:before{content:"";position:absolute;left:0;top:2.1mm;width:1.4mm;height:1.4mm;border-radius:50%;background:var(--acc)}
+ol.n{list-style:none;counter-reset:n}
+ol.n li{counter-increment:n;position:relative;padding-left:6mm;margin-bottom:1.8mm}
+ol.n li:before{content:counter(n,decimal-leading-zero);position:absolute;left:0;top:0;font-weight:800;color:var(--acc);font-size:8.4pt}
+b,strong{font-weight:700}
+.lbl{font-size:7.4pt;font-weight:700;color:var(--mute);letter-spacing:.06em;margin-bottom:1.4mm;text-transform:uppercase}
+.stat{display:flex;gap:4mm}
+.stat div{flex:1;border-left:2px solid var(--acc);padding-left:3mm}
+.stat .v{font-size:17pt;font-weight:800;letter-spacing:-0.03em;line-height:1.1}
+.stat .k{font-size:7.6pt;color:var(--sub);margin-top:.8mm}
+.shot{border:1px solid var(--line);border-radius:2mm;overflow:hidden;background:#fff}
+.shot img{display:block;width:100%}
+.cap{font-size:7.2pt;color:var(--mute);margin-top:1.2mm}
+.head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:5mm;gap:8mm}
+.num{font-size:34pt;font-weight:800;color:var(--acc2);line-height:.9;letter-spacing:-0.04em}
+.pr{display:grid;grid-template-columns:20mm 1fr;gap:1.2mm 3mm;margin-bottom:2.4mm}
+.pr .k{font-size:7.6pt;font-weight:700;color:var(--acc);padding-top:.3mm}
+.sm{font-size:8.2pt;color:var(--sub)}
+table.t{width:100%;border-collapse:collapse;font-size:8.2pt}
+table.t th{text-align:left;font-size:7.2pt;color:var(--mute);font-weight:700;letter-spacing:.04em;border-bottom:1.5px solid var(--ink);padding:1.6mm 2mm}
+table.t td{border-bottom:1px solid var(--line);padding:1.7mm 2mm;vertical-align:top}
+table.t td.p{color:var(--acc);font-weight:700;text-align:right}
+.sec{font-size:7.2pt;font-weight:800;color:#fff;background:var(--ink);border-radius:1mm;padding:.4mm 1.8mm;letter-spacing:.06em}
+.head2{display:flex;justify-content:space-between;align-items:flex-start;gap:8mm;margin-bottom:7mm}
+.head2 h1{margin-top:1.5mm;font-size:21pt}
+.head2.s{margin-bottom:6mm}
+.period{flex:none;min-width:52mm;background:var(--ink);color:#fff;border-radius:3mm;padding:4mm 5mm}
+.period .pl{font-size:7.2pt;font-weight:700;letter-spacing:.08em;color:#9aa6ff}
+.period .pv{font-size:19pt;font-weight:800;letter-spacing:-0.02em;line-height:1.2;margin-top:1mm}
+.period .ps{font-size:8pt;color:#c9cfe0;margin-top:.6mm}
+.pill{flex:none;background:var(--ink);color:#fff;font-weight:700;font-size:10pt;padding:2.2mm 4.5mm;border-radius:10mm;margin-top:4mm}
+.ph{border:1px solid var(--line);border-radius:2mm;overflow:hidden;background:#f7f8fb}
+.ph img{display:block;width:100%;height:100%;object-fit:contain}
+.ct{margin-top:3mm;font-size:10.5pt}
+.stat2{display:flex;gap:4mm;margin-top:5mm}
+.stat2>div{flex:1;border-left:2px solid var(--acc);padding-left:3mm}
+.stat2 .v{font-size:19pt;font-weight:800;letter-spacing:-0.03em;line-height:1.1}
+.stat2 .k{font-size:7.8pt;color:var(--sub);margin-top:1mm}
+.flow{display:flex;flex-direction:column;gap:2.4mm}
+.flow>div{background:var(--soft);border-radius:2.5mm;padding:3mm 4mm;font-size:9pt;color:var(--sub)}
+.flow>div b{display:block;color:var(--ink);font-size:8pt;color:var(--acc);margin-bottom:.4mm}
+.flow>div.on{background:var(--acc2)}
+body{counter-reset:pg}
+.page{counter-increment:pg}
+.foot .pg::after{content:counter(pg,decimal-leading-zero)}
+.pr .k{font-size:8.4pt}
+.crs i{font-style:normal;font-size:6.6pt;font-weight:800;color:var(--acc);background:var(--acc2);border-radius:1mm;padding:0 1mm;vertical-align:1px}
+.crs td{padding:2.6mm 2mm;line-height:1.7}
+.lead2{font-size:10.5pt;color:var(--sub);font-weight:500;margin-top:1.2mm}
+.head2 h1{margin-top:0}
+.period{flex:none;min-width:0;background:none;color:var(--sub);border-radius:0;padding:1.5mm 0 0;text-align:right}
+.period .pl{display:none}
+.period .pv{font-size:10.5pt;font-weight:600;color:var(--sub);margin:0;letter-spacing:0}
+.period .ps{font-size:8pt;color:var(--mute);margin-top:.4mm}
+.pill{background:none;color:var(--mute);font-weight:500;font-size:9pt;padding:0;border-radius:0;margin-top:2mm}
+.dv{padding:0 30mm;display:flex;flex-direction:column;justify-content:center}
+.dvn{font-size:11pt;font-weight:700;color:var(--acc)}
+.dvt{font-size:30pt;margin-top:2mm}
+.dvd{font-size:11pt;color:var(--sub);margin-top:3mm;max-width:170mm}
+.dvl{margin-top:12mm;border-top:1.5px solid var(--ink)}
+.dvi{display:grid;grid-template-columns:70mm 1fr 40mm;padding:3.6mm 0;border-bottom:1px solid var(--line);font-size:10pt;align-items:baseline}
+.dvi span{color:var(--sub)}
+.dvi em{font-style:normal;color:var(--mute);text-align:right;font-size:9pt}
+table.idx tr.ph td{padding-top:4mm;font-weight:800;font-size:9pt;border-bottom:1px solid var(--ink)}
+table.idx tr.ph td span{color:var(--acc);margin-right:2mm}
+table.idx td{font-size:8.4pt}
+/* font bump */
+body{font-size:9.8pt}
+.sm{font-size:9pt}
+.cap{font-size:8pt}
+.tag{font-size:8pt}
+.lbl{font-size:8pt}
+table.t{font-size:9pt}
+table.t th{font-size:8pt}
+table.idx td{font-size:9pt}
+.stat .k{font-size:8.4pt}
+.stat2 .k{font-size:8.6pt}
+.foot{font-size:7.8pt}
+.sec{font-size:7.8pt}
+.period .ps{font-size:8.6pt}
+.pr .k{font-size:8.8pt}
+.dvi em{font-size:9.6pt}
+.pn{font-size:.62em;font-weight:600;color:var(--mute);margin-left:1.5mm;letter-spacing:0;vertical-align:2px}
+p,li,.pr>div,.cap,.card,td,.lead,.lead2{text-wrap:pretty}
+h1,h2,h3{text-wrap:balance}
+table.idx td{padding:1.4mm 2mm}
+table.idx tr.ph td{padding-top:3mm}
+table.trk td,table.trk th{font-size:8pt;padding:1.6mm 2mm}table.trk td:first-child{white-space:nowrap}
+.fx{border:1px solid var(--line);border-radius:2mm;padding:4mm;background:#fff}
+.fxr{margin:0 auto 3mm;width:30mm;text-align:center;background:#1f3b57;color:#fff;font-weight:700;font-size:8.5pt;padding:1.4mm;border-radius:1mm}
+.fxc{display:grid;grid-template-columns:repeat(5,1fr);gap:2mm}
+.fxh{background:#1f3b57;color:#fff;text-align:center;font-weight:700;font-size:8pt;padding:1.3mm;border-radius:1mm;margin-bottom:1.6mm}
+.fxi{font-size:7pt;text-align:center;padding:1.1mm .8mm;border-radius:.8mm;margin-bottom:1.1mm;border:1px solid #d5d9e0;line-height:1.3}
+.fxi.n{background:#c94c4c;color:#fff;border-color:#c94c4c}.fxi.m{background:#5f9fd3;color:#fff;border-color:#5f9fd3}.fxi.e{background:#fff;color:#333}
+.fxl{display:flex;gap:2mm;justify-content:flex-end;margin-top:2mm}.fxl .fxi{margin:0;padding:.8mm 2.5mm}
+table.trk td:nth-child(2){white-space:nowrap}
+
+/* v3 proposal style */
+:root{--navy:#0b1f4b;--acc:#2f54eb;--acc2:#eaf0ff}
+.head2{display:flex;justify-content:space-between;align-items:flex-end;gap:8mm;background:none;color:var(--ink);border-radius:0;padding:0 0 3.6mm;margin-bottom:5mm!important;border-bottom:.45mm solid var(--navy);position:relative}
+.head2:after{content:"";position:absolute;left:0;bottom:-.45mm;width:22mm;height:.45mm;background:var(--acc)}
+.kk{font-size:8.2pt;font-weight:700;color:var(--acc);letter-spacing:.14em;margin-bottom:1.6mm}
+.head2 h1{color:var(--navy);font-size:21pt;margin:0}
+.head2 .pn{color:#9aa3b8;font-weight:600}
+.head2 .lead2{color:var(--sub);font-size:10pt;margin-top:1mm}
+.head2 .meta{margin-top:2.4mm}
+.head2 .tag{background:#fff;color:var(--sub);border:1px solid #d6dbe6;font-weight:600}
+.head2 .tag.a{background:var(--navy);color:#fff;border-color:var(--navy)}
+.head2 .period{padding:0;text-align:right}
+.head2 .period .pv{color:var(--navy);font-size:11pt;font-weight:700}
+.head2 .period .ps{color:var(--mute)}
+.head2 .pill{color:var(--sub);font-weight:600;margin:0}
+.hm{font-size:14pt;font-weight:700;letter-spacing:-0.025em;line-height:1.45;color:var(--navy);margin:0 0 6.5mm;padding:0;border:0}
+.hm em{font-style:normal;color:var(--acc)}
+.pr{grid-template-columns:22mm 1fr;align-items:baseline}
+.pr .k{font-size:11pt!important;font-weight:800;color:var(--navy);padding-top:0;position:relative;padding-left:3mm}
+.pr .k:before{content:"";position:absolute;left:0;top:.45em;width:1.2mm;height:1.2mm;background:var(--acc)}
+h3.ct,.ct{font-size:11.5pt;color:var(--navy)}
+.lbl{color:var(--acc)}
+.flow>div b{font-size:9pt}
+.num{color:var(--acc)!important}
+.stat2 .v,.stat .v{color:var(--navy)}
+.stat2>div,.stat div{border-left-color:var(--acc)}
+/* divider: split panel */
+.page.dv{display:grid;grid-template-columns:110mm 1fr;grid-template-rows:1fr auto auto 1fr;column-gap:22mm;padding:0 24mm 0 0;background:linear-gradient(90deg,var(--navy) 0 110mm,#fff 110mm)}
+.dv .dvn{grid-column:1;grid-row:2;padding-left:22mm;color:#8fa6ff;font-size:11pt;letter-spacing:.16em;font-weight:700;text-transform:uppercase}
+.dv .dvt{grid-column:1;grid-row:3;padding-left:22mm;color:#fff;font-size:30pt;margin-top:3mm;align-self:start}
+.dv .dvd{grid-column:1;grid-row:4;padding:5mm 12mm 0 22mm;color:#c3cadb;font-size:10.5pt;align-self:start;max-width:none}
+.dv .dvl{grid-column:2;grid-row:1/5;align-self:center;margin:0;border-top:.45mm solid var(--navy)}
+.dv .dvi{grid-template-columns:52mm 1fr 30mm;border-bottom:1px solid var(--line);padding:4.2mm 0}
+.dv .dvi b{color:var(--navy)}.dv .dvi span{color:var(--sub)}.dv .dvi em{color:var(--mute)}
+.page.dv .foot{color:var(--mute);left:132mm}
+h1{color:var(--navy)}
+
+/* v4 consistency */
+.pr>div:not(.k),.sm,.flow>div,ul.b li{font-size:9.4pt;color:#3a4252}
+.pr>div:not(.k) b,.sm b{color:var(--ink)}
+h3.ct,.ct{font-size:11pt}
+.cap{font-size:8pt}
+
+@media screen{
+html,body{background:#e8eaef}
+.topbar{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px max(16px,calc((100vw - 1123px)/2));background:rgba(18,23,34,.92);backdrop-filter:blur(8px);font-size:14px}
+.topbar a{color:#fff;text-decoration:none;font-weight:600}
+.topbar .dl{background:#3552f2;padding:8px 14px;border-radius:999px;white-space:nowrap}
+.pages{padding:24px 0 48px}
+.page{scroll-margin-top:72px}
+.page{margin:0 auto 24px;box-shadow:0 4px 24px rgba(18,23,34,.12);background:#fff;zoom:var(--fit,1)}
+}
+@media print{.topbar{display:none}}
+</style>
+</head>
+<body>
+<div class="topbar"><a href="../">← engmusae.github.io</a><a class="dl" href="jeong-eunseo-portfolio.pdf" download>PDF 다운로드</a></div>
+<div class="pages">
+
+<!-- 1 COVER -->
+<section id="p1" class="page" style="padding:0;background:var(--navy);color:#fff">
+  <div style="position:absolute;left:20mm;top:22mm;font-size:8.5pt;letter-spacing:.2em;font-weight:600;color:#9aa6ff">PORTFOLIO · 2026</div>
+  <div style="position:absolute;left:20mm;top:62mm;right:20mm">
+    <div style="font-size:12pt;font-weight:600;color:#b8c0ff">AI Service Planner</div>
+    <div style="font-size:44pt;font-weight:800;letter-spacing:-0.04em;line-height:1.1;margin-top:2mm">정은서</div>
+    <div style="font-size:16pt;font-weight:600;line-height:1.5;margin-top:8mm;max-width:190mm;letter-spacing:-0.02em">사용자의 문제를 정의하고,<br>AI로 풀 수 있는지 <span style="color:#8ea0ff">프로토타입으로 검증하는</span> 서비스 기획자입니다.</div>
+  </div>
+  <div style="position:absolute;left:20mm;right:20mm;bottom:20mm;display:flex;justify-content:space-between;align-items:flex-end;font-size:8.6pt;color:#c9cfe0;line-height:1.8">
+    <div>SSAFY 16기 · Python 백엔드 &amp; AI 서비스<br>한양대학교 교육공학과 · 정보시스템학과(다중전공)</div>
+    <div style="text-align:right">jes107444@gmail.com</div>
+  </div>
+  <svg style="position:absolute;right:20mm;top:20mm" width="150" height="150" viewBox="0 0 150 150" fill="none">
+    <circle cx="30" cy="30" r="6" fill="#3552f2"/><circle cx="75" cy="30" r="6" fill="#3552f2" opacity=".6"/><circle cx="120" cy="30" r="6" fill="#3552f2" opacity=".3"/>
+    <circle cx="30" cy="75" r="6" fill="#3552f2" opacity=".6"/><circle cx="75" cy="75" r="9" fill="#8ea0ff"/><circle cx="120" cy="75" r="6" fill="#3552f2" opacity=".6"/>
+    <circle cx="30" cy="120" r="6" fill="#3552f2" opacity=".3"/><circle cx="75" cy="120" r="6" fill="#3552f2" opacity=".6"/><circle cx="120" cy="120" r="6" fill="#3552f2"/>
+    <path d="M30 30 L75 75 L120 120 M75 75 L120 30 M75 75 L30 120" stroke="#3552f2" stroke-width="1.5" opacity=".5"/>
+  </svg>
+</section>
+
+<!-- 2 ABOUT -->
+<section id="p2" class="page" style="--z:1.12">
+  <div class="head2 s"><div><div class="kk">ABOUT</div><h1>기획서로 끝나지 않는 기획을 합니다</h1><p class="lead2">요구사항 정의서와 화면 설계에서 출발해 Figma 프로토타입과 사용자 검증까지 거치며<br>아이디어가 실제 사용자에게 작동하는지 확인해 왔습니다.</p></div></div>
+  <div class="lbl" style="margin-top:8mm">일하는 방식</div>
+  <div class="grid g3" style="gap:5mm">
+    <div class="card" style="padding:5mm 6mm"><div class="num" style="font-size:22pt">01</div><h3 style="margin-top:2mm;font-size:11pt">문제를 숫자로 정의</h3><p class="sm">설문·인터뷰·페르소나·5Whys로 사용자 문제를 구체화합니다.<br>HYLO에서는 재학생 설문으로 "알림은 보지만 참여하지 않는" 74.4%를 찾아 기획의 출발점으로 삼았습니다.</p></div>
+    <div class="card" style="padding:5mm 6mm"><div class="num" style="font-size:22pt">02</div><h3 style="margin-top:2mm;font-size:11pt">AI가 맡을 일과 맡지 않을 일을 설계</h3><p class="sm">AI에게 모든 걸 맡기지 않고 역할을 나눕니다.<br>커리어WON케어에서는 AI가 상황 진단과 업무 정리를, 규칙 엔진이 계산을 맡고, 거래 실행은 고객 승인을 거치게 설계했습니다.</p></div>
+    <div class="card" style="padding:5mm 6mm"><div class="num" style="font-size:22pt">03</div><h3 style="margin-top:2mm;font-size:11pt">검증하고, 전달하기</h3><p class="sm">Figma 프로토타입과 검증 지표로 아이디어를 확인합니다.<br>알고리즘랩스에서는 비전공 고객에게 노코드 AI 플랫폼을 전달해 만족도 4.9/5.0을 받았습니다.</p></div>
+  </div>
+  <div class="lbl" style="margin-top:7mm">Skills</div>
+  <div class="grid g3" style="gap:5mm">
+    <div><h3>서비스 기획</h3><div class="meta" style="margin-top:1mm"><span class="tag">요구사항 정의·추적</span><span class="tag">IA·화면 설계</span><span class="tag">Figma 프로토타입</span><span class="tag">설문·UT 설계</span><span class="tag">BMC·수익 모델</span><span class="tag">경쟁 분석</span></div></div>
+    <div><h3>AI 서비스 기획</h3><div class="meta" style="margin-top:1mm"><span class="tag a">AI 기능·역할 정의</span><span class="tag a">노코드 AI (AI Canvas)</span><span class="tag a">프롬프트 전략 설계</span><span class="tag">AI 활용 과정 기획</span><span class="tag">검증 지표 설계</span></div></div>
+    <div><h3>데이터</h3><div class="meta" style="margin-top:1mm"><span class="tag">회귀·분류·추천 모델 평가</span><span class="tag">SQL</span><span class="tag">Orange3</span><span class="tag">R</span><span class="tag">SPSS</span><span class="tag">웹 크롤링</span></div></div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 2 PROFILE -->
+<section id="p3" class="page" style="--z:1.12">
+  <div class="head2 s"><div><div class="kk">PROFILE</div><h1>학력 · 경력 · 수상</h1></div></div>
+  <div class="grid" style="grid-template-columns:1.3fr 1fr;margin-top:7mm;gap:12mm">
+    <div>
+      <div class="lbl">학력</div>
+      <table class="t" style="margin-bottom:7mm">
+        <tr><td style="width:28mm;color:var(--mute)">2021.03 – 2026.02</td><td><b>한양대학교</b> 교육공학과 · 정보시스템학과(제2전공) 졸업<br><span class="sm">평점 4.28 / 4.5 · Summa Cum Laude</span></td></tr>
+      </table>
+      <div class="lbl">경력 · 활동</div>
+      <table class="t">
+        <tr><td style="width:28mm;color:var(--mute)">2026</td><td><b>SSAFY 16기</b> · Python 백엔드 &amp; AI 서비스 과정</td></tr>
+        <tr><td style="color:var(--mute)">2025.03 – 06</td><td><b>비즈니스프로젝트학기제 NewBiz Lab</b> · HYLO 기획</td></tr>
+        <tr><td style="color:var(--mute)">2025.02</td><td><b>MCI The Entrepreneurial School</b> 해외 수학</td></tr>
+        <tr><td style="color:var(--mute)">2024 상반기</td><td><b>알고리즘랩스</b> · AI 서비스 교육 기획·운영 인턴</td></tr>
+        <tr><td style="color:var(--mute)">2023 – 2024</td><td><b>IT 연합 동아리 UMC 5기</b> · PM, '썰매' MVP 배포</td></tr>
+      </table>
+    </div>
+    <div>
+      <div class="lbl">수상</div>
+      <table class="t" style="margin-bottom:7mm">
+        <tr><td style="width:16mm;color:var(--mute)">2026</td><td>우리은행 X SSAFY 아이디어 경진대회 <b>장려상</b></td></tr>
+        <tr><td style="color:var(--mute)">2025.11</td><td>한국교육공학회·한국교육정보미디어학회 추계공동학술대회 우수 포스터 발표상 <b>최우수상</b></td></tr>
+        <tr><td style="color:var(--mute)">2023</td><td>UMC 5기 아이디어톤 <b>우수상</b></td></tr>
+        <tr><td style="color:var(--mute)">2023</td><td>IC-PBL Championship <b>대상</b></td></tr>
+        <tr><td style="color:var(--mute)">2023</td><td>Value Creating 프로젝트 <b>장려상</b></td></tr>
+      </table>
+      <div class="lbl">자격</div>
+      <table class="t">
+        <tr><td>SQL 개발자 (SQLD)</td></tr>
+        <tr><td>데이터분석 준전문가 (ADsP)</td></tr>
+        <tr><td>Google Analytics 자격증 (GAIQ)</td></tr>
+        <tr><td>전산회계 2급</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 3 INDEX -->
+<section id="p4" class="page" style="--z:1.12">
+  <div class="head2 s"><div><div class="kk">INDEX</div><h1>프로젝트 한눈에 보기</h1><p class="lead2">서비스 기획·PM에서 출발해 AI 서비스 기획으로 넓혀 온 순서로 담았습니다.<br>각 묶음 안에서는 시간 순입니다.</p></div></div>
+  <table class="t idx" style="margin-top:5mm">
+    <tr><th style="width:62mm">프로젝트</th><th style="width:30mm">기간</th><th style="width:30mm">역할</th><th>핵심</th><th style="width:10mm;text-align:right">p.</th></tr>
+    <tr class="ph"><td colspan="5"><span>Part 1</span> 서비스 기획 · PM</td></tr>
+    <tr><td><b>HY-LMS 개선 기획</b></td><td>2023.03 – 06</td><td>PM · 디자이너</td><td>요구사항 30·화면 68·DB 39 추적 설계, 아키텍처, AI 챗봇 기획</td><td class="p">6</td></tr>
+    <tr><td><b>목표관리(OKR) 플랫폼 기획</b></td><td>2023</td><td>팀장</td><td>퇴사 리뷰 크롤링·회귀 분석으로 원인 도출 → 플랫폼 기획</td><td class="p">10</td></tr>
+    <tr><td><b>Miracle Play MVP 개선</b></td><td>2023.09 – 12</td><td>팀원</td><td>리텐션 목표 개선 방향, AS-IS/TO-BE 화면·DB 설계</td><td class="p">11</td></tr>
+    <tr><td><b>썰매(Survey Mate)</b></td><td>2023.11 – 2024</td><td>PM · 9인 팀</td><td>문제 정의부터 MVP 배포까지, 아이디어톤 우수상</td><td class="p">12</td></tr>
+    <tr class="ph"><td colspan="5"><span>Part 2</span> AI 서비스 기획</td></tr>
+    <tr><td><b>알고리즘랩스 인턴</b></td><td>2024 상반기</td><td>인턴</td><td>고객별 AI 활용 과정 약 20개 기획·운영, 만족도 4.9/5.0</td><td class="p">15</td></tr>
+    <tr><td><b>HYLO</b></td><td>2025.03 – 06</td><td>3인 팀</td><td>설문 분석, 양면 플랫폼 프로토타입, AI 인터뷰 분석 기획</td><td class="p">17</td></tr>
+    <tr><td><b>픽업 플레이</b></td><td>2025.04</td><td>3인 팀</td><td>AI 맞춤 학습 콘텐츠 결합 모빌리티, 수익 모델 설계</td><td class="p">19</td></tr>
+    <tr><td><b>CoAware</b></td><td>2025</td><td>6인 공동 연구</td><td>회의 음성 분석 → LLM 개인 피드백, 교사 검토 단계 설계, 최우수상</td><td class="p">20</td></tr>
+    <tr><td><b>커리어WON케어</b></td><td>2026</td><td>팀</td><td>고객 여정·AI 역할 분리·검증 지표 설계, 장려상</td><td class="p">23</td></tr>
+    <tr class="ph"><td colspan="5"><span>+</span> 전공 역량</td></tr>
+    <tr><td><b>정보시스템학 제2전공 · 해외 수학</b></td><td>2021 – 2026</td><td>—</td><td>시스템 분석·설계, 개발·데이터, Algorithmic Thinking, Human–AI Collaboration</td><td class="p">25</td></tr>
+  </table>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- PART 1 -->
+<section id="p5" class="page dv">
+  <div class="dvn">Part 1</div>
+  <h1 class="dvt">서비스 기획 · PM</h1>
+  <p class="dvd">사용자 문제를 정의하고, 요구사항·화면·데이터 설계를 거쳐 MVP까지 이끈 프로젝트</p>
+  <div class="dvl"><div class="dvi"><b>HY-LMS 개선 기획</b><span>대학 LMS 요구사항·화면·DB 설계</span><em>2023.03 – 06</em></div><div class="dvi"><b>목표관리(OKR) 플랫폼 기획</b><span>리뷰 데이터 분석 → 플랫폼 기획</span><em>2023</em></div><div class="dvi"><b>Miracle Play MVP 개선</b><span>게임 플랫폼 리텐션 UX</span><em>2023.09 – 12</em></div><div class="dvi"><b>썰매(Survey Mate)</b><span>설문 중개 C2C 서비스 PM</span><em>2023.11 – 2024</em></div></div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 9 HY-LMS A -->
+<section id="p6" class="page" style="--z:1.12">
+  <div class="head2">
+    <div>
+      <div class="kk">PART 1 · 서비스 기획·PM</div>
+      <h1>HY-LMS 개선 기획 <span class="pn">(1/4)</span></h1>
+      <p class="lead2">흩어진 학습 도구를 하나로 모은 대학 LMS 개선</p>
+      <div class="meta"><span class="tag a">PM · 디자이너 · 주제 제안</span><span class="tag">정보시스템학과 ERP시스템</span><span class="tag">3인 팀</span></div>
+    </div>
+    <div class="period"><div class="pl">수행 기간</div><div class="pv">2023.03 – 06</div><div class="ps">2023년 1학기</div></div>
+  </div>
+  <p class="hm">학생들이 LMS 밖에서 공부하는 이유를 찾아, <em>흩어진 학습 도구를 LMS 안으로</em> 모았습니다.</p>
+  <div class="grid" style="grid-template-columns:1fr 1.15fr;gap:9mm">
+    <div>
+      <div class="pr"><div class="k">문제</div><div>번역투 기능명, 불명확한 메뉴 위계.<br>협업 기능이 없어 학생들은 <b>메신저·화상회의 도구를 따로</b> 썼습니다.</div></div>
+      <div class="pr"><div class="k">접근</div><div>사용자 조사·페르소나·타 대학 벤치마킹</div></div>
+      <div class="stat2">
+        <div><div class="v">30</div><div class="k">요구사항</div></div>
+        <div><div class="v">68</div><div class="k">화면 설계</div></div>
+        <div><div class="v">39</div><div class="k">DB 테이블</div></div>
+      </div>
+      
+    </div>
+    <div>
+      <div class="ph" style="height:92mm"><img src="img/lms_setting.jpg"></div>
+      <div class="cap">화면 설계: 설정 영역 AS-IS / TO-BE</div>
+    </div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 9 HY-LMS B -->
+<section id="p7" class="page" style="--z:1.12">
+  <div class="head2 s">
+    <div><div class="kk">PART 1 · 서비스 기획·PM</div><h1>HY-LMS 개선 기획 <span class="pn">(2/4)</span></h1><p class="lead2">사용자 조사, AI 챗봇, 데이터베이스 설계</p></div>
+    <div class="pill">2023년 1학기</div>
+  </div>
+  <p class="hm">이용 안내는 <em>AI 챗봇</em>으로, 팀 협업은 <em>LMS 안 커뮤니티</em>로 옮겼습니다.</p>
+  <div class="grid g3" style="gap:7mm"><div><h3 class="ct" style="margin-top:0">사용자 조사</h3><p class="sm">재학생 설문으로 불편 지점을 확인하고 페르소나를 설정했습니다.</p></div><div><h3 class="ct" style="margin-top:0">AI 챗봇 설계</h3><p class="sm">과제·학점·FAQ를 챗봇에게 묻고, <b>내 학습 데이터</b>도 질문할 수 있게 설계했습니다.</p></div><div><h3 class="ct" style="margin-top:0">데이터베이스 설계</h3><p class="sm">5개 영역을 39개 테이블로 설계했습니다.</p></div></div>
+  <div class="grid g2" style="gap:6mm;margin-top:6mm"><div><div class="ph" style="height:72mm"><img src="img/lms_chat.jpg"></div><div class="cap">AI 챗봇 화면 설계</div></div><div><div class="ph" style="height:72mm"><img src="img/lms_comm.jpg"></div><div class="cap">커뮤니티 화면 AS-IS / TO-BE</div></div></div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 9 HY-LMS C -->
+<section id="p8" class="page" style="--z:1.12">
+  <div class="head2 s">
+    <div><div class="kk">PART 1 · 서비스 기획·PM</div><h1>HY-LMS 개선 기획 <span class="pn">(3/4)</span></h1><p class="lead2">기능 → 요구사항 → 화면 → DB를 한 줄로 추적</p></div>
+    <div class="pill">2023년 1학기</div>
+  </div>
+  <p class="hm">기능 하나가 어떤 화면과 어떤 데이터로 이어지는지 <em>끝까지 추적</em>했습니다.</p>
+  <div class="grid" style="grid-template-columns:.95fr 1.05fr;gap:8mm">
+    <div>
+      <div class="fx"><div class="fxr">LMS</div><div class="fxc"><div><div class="fxh">설정</div><div class="fxi m">계정 관리</div><div class="fxi m">기능 관리</div><div class="fxi m">알림 관리</div><div class="fxi e">파일 관리</div></div><div><div class="fxh">대시보드</div><div class="fxi m">캘린더 관리</div><div class="fxi e">할 일 관리</div><div class="fxi e">최근 피드백 관리</div></div><div><div class="fxh">과목</div><div class="fxi e">과목 선택·홈·사용자 및 그룹</div><div class="fxi e">수업계획서·공지·문의게시판</div><div class="fxi e">강의콘텐츠·강의자료실</div><div class="fxi m">과제 및 평가</div><div class="fxi e">출결/학습현황·성적</div><div class="fxi n">토론</div><div class="fxi n">챌린지</div></div><div><div class="fxh">커뮤니티</div><div class="fxi e">메시지함 관리</div><div class="fxi m">새 메시지 작성</div><div class="fxi n">커뮤니티 관리</div><div class="fxi n">동료 평가</div></div><div><div class="fxh">챗봇</div><div class="fxi n">대화창</div><div class="fxi n">과제 정보</div><div class="fxi n">학점 관리</div><div class="fxi n">FAQ</div><div class="fxi n">기록</div></div></div><div class="fxl"><span class="fxi n">신규 개발</span><span class="fxi m">수정 개발</span><span class="fxi e">기존 활용</span></div></div>
+      <div class="cap">솔루션 기능 구성도 (설계서 내용을 읽기 쉽게 다시 그림)</div>
+    </div>
+    <div>
+      <p class="sm" style="margin-top:0">기능을 신규·수정·기존 활용으로 나눠 개발 범위를 정했습니다.</p>
+      <div class="lbl" style="margin-top:4mm">요구사항 추적표 발췌 · 챗봇 영역</div>
+      <table class="t trk">
+        <tr><th>요구사항 ID</th><th>화면 ID</th><th>DB 테이블</th></tr>
+        <tr><td>CHAT-01 대화창</td><td>CHAT-SC-02</td><td>ChatBot, Conversation, Question, Reply, Language</td></tr>
+        <tr><td>CHAT-02 과제 정보</td><td>CHAT-SC-04</td><td>Course, Assignment, Submission, Question, Reply</td></tr>
+        <tr><td>CHAT-03 학점 관리</td><td>CHAT-SC-06</td><td>Course, Question, Reply</td></tr>
+        <tr><td>CHAT-04 FAQ</td><td>CHAT-SC-08, 09</td><td>FAQ, Comment, Question, Reply</td></tr>
+        <tr><td>CHAT-05 기록</td><td>CHAT-SC-11</td><td>History, Conversation, Question, Reply</td></tr>
+      </table>
+      <p class="sm" style="margin-top:3mm;color:var(--mute)">전체 요구사항 30개 · 화면 68개 · DB 테이블 39개</p>
+    </div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 9 HY-LMS D -->
+<section id="p9" class="page" style="--z:1.12">
+  <div class="head2 s">
+    <div><div class="kk">PART 1 · 서비스 기획·PM</div><h1>HY-LMS 개선 기획 <span class="pn">(4/4)</span></h1><p class="lead2">직접 만들 것과 외부 서비스로 붙일 것을 나눈 아키텍처</p></div>
+    <div class="pill">2023년 1학기</div>
+  </div>
+  <p class="hm">핵심은 직접 운영하고, 부가 기능은 <em>검증된 SaaS로 붙여</em> 개발 범위를 줄였습니다.</p>
+  <div class="grid" style="grid-template-columns:1.3fr .7fr;gap:8mm">
+    <div>
+      <div class="ph" style="height:auto;padding:0"><img src="img/lms_arch.jpg" style="width:100%;height:auto;display:block"></div>
+      <div class="cap">소프트웨어 전체 구조도</div>
+    </div>
+    <div>
+      <h3 class="ct" style="margin-top:0">핵심 LMS는 직접 운영</h3>
+      <p class="sm">AWS EC2 + Django 웹 서버<br>DB는 Aurora(MySQL), 파일은 EFS로 분리</p>
+      <h3 class="ct">부가 기능은 SaaS로 연동</h3>
+      <p class="sm">커뮤니티 Sendbird · 챗봇 Wisenut<br>디지털 배지 Credly + NFT(ERC-721)</p>
+    </div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 11 OKR A -->
+<section id="p10" class="page" style="--z:1.12">
+  <div class="head2">
+    <div>
+      <div class="kk">PART 1 · 서비스 기획·PM</div>
+      <h1>목표관리(OKR) 플랫폼 기획</h1>
+      <p class="lead2">리뷰 데이터로 조기 퇴사 원인을 찾고, 해결 플랫폼을 기획하다</p>
+      <div class="meta"><span class="tag a">팀장</span><span class="tag">웹 크롤링</span><span class="tag">R 상관분석</span><span class="tag">Orange3 회귀분석</span><span class="tag">현대자동차 실무자 연계</span></div>
+    </div>
+    <div class="period"><div class="pl">수행 기간</div><div class="pv">2023</div><div class="ps">교육공학회 실무자 발제 프로젝트</div></div>
+  </div>
+  <p class="hm">감이 아닌 <em>퇴사자 리뷰 데이터</em>로 원인을 찾고, 그 원인을 푸는 플랫폼을 기획했습니다.</p>
+  <div class="grid" style="grid-template-columns:1fr 1.15fr;gap:9mm">
+    <div>
+      <div class="flow">
+        <div><b>1 · 문제</b>실무자 인터뷰: 조기 퇴사가 늘지만 원인을 모름</div>
+        <div><b>2 · 수집</b>기업 리뷰 커뮤니티의 퇴사자 리뷰 크롤링</div>
+        <div><b>3 · 분석</b>R 상관분석, Orange3 회귀분석 → 1순위 '커리어 향상'</div>
+        <div class="on"><b>4 · 해결</b>목표관리(OKR) 프레임워크 제안과 실행 플랫폼 기획·구현</div>
+      </div>
+      <div class="card" style="margin-top:4mm">실무자에게 <b>"실제 리뷰 분석에 근거한 해결책"</b>이라는 평가를 받았습니다.</div>
+    </div>
+    <div>
+      <div class="ph" style="height:92mm"><img src="img/okr_platform.png"></div>
+      <div class="cap">직접 기획·구현한 OKR 플랫폼 프로토타입 화면</div>
+    </div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 12 MIRACLE -->
+<section id="p11" class="page" style="--z:1.12">
+  <div class="head2 s">
+    <div><div class="kk">PART 1 · 서비스 기획·PM</div><h1>Miracle Play MVP 개선</h1><p class="lead2">신규 유입과 리텐션을 위한 게임 플랫폼 개선</p><div class="meta"><span class="tag">IT프로젝트관리론 · 5인 팀</span></div></div>
+    <div class="pill">2023년 2학기</div>
+  </div>
+  <p class="hm">게이머 리서치로 찾은 요구를 <em>Reach · Engage · Retain</em> 단계별 개선안으로 바꿨습니다.</p>
+  <div class="grid" style="grid-template-columns:.8fr 1.2fr;gap:8mm">
+    <div>
+      
+      <div class="pr"><div class="k">목표</div><div>블록체인 게임 플랫폼의 <b>신규 유입과 리텐션</b></div></div>
+      <div class="pr"><div class="k">개선</div><div>가치 실현 시간 단축, 오늘의 퀘스트, 캐릭터 커스터마이징, 커뮤니티</div></div>
+      <div class="pr"><div class="k">산출물</div><div>AS-IS / TO-BE 화면과 DB 설계</div></div>
+    </div>
+    <div>
+      <div class="ph" style="height:92mm"><img src="img/mp_main.jpg"></div>
+      <div class="cap">메인 화면 AS-IS / TO-BE</div>
+    </div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 8 SSEOLMAE A -->
+<section id="p12" class="page" style="--z:1.12">
+  <div class="head2">
+    <div>
+      <div class="kk">PART 1 · 서비스 기획·PM</div>
+      <h1>썰매(Survey Mate) <span class="pn">(1/2)</span></h1>
+      <p class="lead2">설문 조사자와 응답자를 잇는 C2C 설문 서비스</p>
+      <div class="meta"><span class="tag a">PM · 서비스 기획 · 팀 매니징</span><span class="tag">IT 연합 동아리 UMC 5기</span><span class="tag">9인 팀 (디자인 1 · 서버 3 · 웹 4)</span></div>
+    </div>
+    <div class="period"><div class="pl">수행 기간</div><div class="pv">2023 – 2024</div><div class="ps">UMC 5기 · 아이디어톤 2023.11</div></div>
+  </div>
+  <p class="hm">"보상이 진짜 올까?"라는 불신을 <em>자동 지급 기능</em>으로 풀고, 9인 팀을 MVP 배포까지 이끌었습니다.</p>
+  <div class="grid" style="grid-template-columns:1fr 1.15fr;gap:9mm">
+    <div>
+      <div class="pr"><div class="k">문제</div><div>대학생 설문은 커뮤니티 홍보와 기프티콘 추첨에 기대고, 응답자는 <b>보상이 실제로 지급되는지 믿기 어렵습니다.</b></div></div>
+      <div class="pr"><div class="k">해결</div><div>누구나 설문을 올리고, 응답하면 포인트가 <b>자동 지급</b>되는 C2C 설문 플랫폼</div></div>
+      <div class="pr"><div class="k">역할</div><div>아이디어 발표·팀 빌딩, 9명의 일정·범위 관리</div></div>
+      <div class="card" style="margin-top:4mm"><div class="stat"><div><div class="v" style="font-size:13pt">MVP 배포 · 우수상</div><div class="k">Demo Day 전 반응형 웹 MVP 배포, UMC 아이디어톤 우수상</div></div></div></div>
+    </div>
+    <div>
+      <div class="ph" style="height:92mm"><img src="img/ssm_mvp.jpg"></div>
+      <div class="cap">아이디어톤 발표 자료: MVP 핵심 기능 정의 (직접 작성)</div>
+    </div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 8 SSEOLMAE B -->
+<section id="p13" class="page" style="--z:1.12">
+  <div class="head2 s">
+    <div><div class="kk">PART 1 · 서비스 기획·PM</div><h1>썰매(Survey Mate) <span class="pn">(2/2)</span></h1><p class="lead2">신뢰 문제를 기능으로 풀고, 9명이 MVP까지 가게 하기</p></div>
+    <div class="pill">2023 – 2024 · UMC 5기</div>
+  </div>
+  <p class="hm">기능 정의부터 일정 관리, Demo Day까지 <em>PM으로 끝까지</em> 챙겼습니다.</p>
+  <div class="grid g3" style="gap:7mm"><div><h3 class="ct" style="margin-top:0">설문 등록과 보상 자동화</h3><p class="sm">게시 기간만큼 포인트를 차감하고, 응답하면 자동 지급합니다.</p></div><div><h3 class="ct" style="margin-top:0">Milestone &amp; Duty Sheet</h3><p class="sm">9명의 일정·역할을 시트로 관리하고, 화면 설계서로 개발 범위를 고정했습니다.</p></div><div><h3 class="ct" style="margin-top:0">Demo Day 부스 운영</h3><p class="sm">체험 동선을 기획하고, 확장안(응답 데이터 거래·광고 리워드)을 정리했습니다.</p></div></div>
+  <div class="grid g2" style="gap:6mm;margin-top:6mm"><div><div class="ph" style="height:72mm"><img src="img/ssm_app.png"></div><div class="cap">설문 등록·보상 화면 설계</div></div><div><div class="ph" style="height:72mm"><img src="img/ssm_demo.png"></div><div class="cap">Demo Day 부스 운영</div></div></div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- PART 2 -->
+<section id="p14" class="page dv">
+  <div class="dvn">Part 2</div>
+  <h1 class="dvt">AI 서비스 기획</h1>
+  <p class="dvd">AI가 해결의 핵심이 되는 서비스를 기획하고, 실제 고객에게 AI 제품을 전달한 경험</p>
+  <div class="dvl"><div class="dvi"><b>알고리즘랩스</b><span>노코드 AI 플랫폼 교육 기획·운영 인턴</span><em>2024 상반기</em></div><div class="dvi"><b>HYLO</b><span>GPS 미션 네트워킹 앱, AI 인터뷰 미션</span><em>2025.03 – 06</em></div><div class="dvi"><b>픽업 플레이</b><span>AI 학습 콘텐츠를 결합한 모빌리티</span><em>2025.04</em></div><div class="dvi"><b>CoAware</b><span>회의 음성 분석 AI 피드백 · 최우수상</span><em>2025</em></div><div class="dvi"><b>커리어WON케어</b><span>이직 금융 업무 AI 서비스 · 장려상</span><em>2026</em></div></div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 7 ALGORITHMLABS A -->
+<section id="p15" class="page" style="--z:1.12">
+  <div class="head2">
+    <div>
+      <div class="kk">PART 2 · AI 서비스 기획</div>
+      <h1>알고리즘랩스 AI 서비스 교육 기획·운영 인턴 <span class="pn">(1/2)</span></h1>
+      <p class="lead2">노코드 AI 플랫폼을 고객이 실제로 쓰게 만들기</p>
+      <div class="meta"><span class="tag a">AI 스타트업 알고리즘랩스</span><span class="tag">AI 서비스 교육 기획·운영 인턴</span><span class="tag">B2B · B2G</span></div>
+    </div>
+    <div class="period"><div class="pl">수행 기간</div><div class="pv">2024 상반기</div><div class="ps">현장실습 2024.03–06 포함 약 6개월</div></div>
+  </div>
+  <p class="hm">비전공 고객이 AI 제품에서 <em>어디서 막히는지</em> 현장에서 반복해 확인했습니다.</p>
+  <div class="grid" style="grid-template-columns:1fr 1.15fr;gap:9mm">
+    <div>
+      <div class="pr"><div class="k">상황</div><div>노코드 AI 플랫폼 'AI Canvas'도 비전공 고객에게는 <b>여전히 어려운 기술</b>이었습니다.</div></div>
+      <div class="pr"><div class="k">역할</div><div>고객사별 활용 과정 기획, 실습 자료 제작, 고객 문의 대응</div></div>
+      <div class="stat2">
+        <div><div class="v">약 20개</div><div class="k">동시에 기획·운영한<br>고객별 과정</div></div>
+        <div><div class="v">4.9</div><div class="k">교사 대상 과정<br>만족도 (5점)</div></div>
+        <div><div class="v">4.5</div><div class="k">현대자동차 과정<br>평균 만족도 (5점)</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="ph" style="height:92mm"><img src="img/alab_canvas.jpg"></div>
+      <div class="cap">고객사에 제안한 AI Canvas 활용 과정 제안서 중 플랫폼 화면 소개</div>
+    </div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 7 ALGORITHMLABS B -->
+<section id="p16" class="page" style="--z:1.12">
+  <div class="head2 s">
+    <div><div class="kk">PART 2 · AI 서비스 기획</div><h1>알고리즘랩스 AI 서비스 교육 기획·운영 인턴 <span class="pn">(2/2)</span></h1><p class="lead2">고객 데이터에 맞춘 실습과 수준별 커리큘럼</p></div>
+    <div class="pill">2024 상반기 · 약 6개월</div>
+  </div>
+  <p class="hm">같은 AI 플랫폼도 <em>고객의 데이터와 수준</em>에 맞춰야 실제로 쓰입니다.</p>
+  <div class="grid g3" style="gap:7mm"><div><h3 class="ct" style="margin-top:0">수준별 커리큘럼 설계</h3><p class="sm">초·중·고 단계별 과정을 지자체에 제안해 <b>원주시 계약</b>으로 이어졌습니다.</p></div><div><h3 class="ct" style="margin-top:0">고객 데이터 기반 AI 실습</h3><p class="sm">제조는 불량 이미지 분류, HR은 퇴직자 예측처럼 고객 업무에 맞춘 실습을 설계했습니다.</p></div><div><h3 class="ct" style="margin-top:0">운영과 VoC 반영</h3><p class="sm">수강 후기와 문의를 정리해 다음 회차에 바로 반영했습니다.</p></div></div>
+  <div class="grid g2" style="gap:6mm;margin-top:6mm"><div><div class="ph" style="height:72mm"><img src="img/alab_ex.png"></div><div class="cap">고객 데이터 기반 AI 실습 자료</div></div><div><div class="ph" style="height:72mm"><img src="img/alab_review.jpg"></div><div class="cap">교사 대상 과정 수강 후기·만족도</div></div></div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 10 HYLO A -->
+<section id="p17" class="page" style="--z:1.12">
+  <div class="head2">
+    <div>
+      <div class="kk">PART 2 · AI 서비스 기획</div>
+      <h1>HYLO <span class="pn">(1/2)</span></h1>
+      <p class="lead2">행동으로 연결되는 GPS 미션형 캠퍼스 네트워킹 앱</p>
+      <div class="meta"><span class="tag a">Design Thinking</span><span class="tag">Figma 프로토타입</span><span class="tag">양면 플랫폼</span><span class="tag">비즈니스프로젝트학기제 · 3인 팀</span></div>
+    </div>
+    <div class="period"><div class="pl">수행 기간</div><div class="pv">2025년 1학기</div><div class="ps">12주 · 비즈니스프로젝트학기제</div></div>
+  </div>
+  <p class="hm">"알림은 보지만 참여하지 않는" 학생들을 <em>글이 아닌 행동(미션)</em>으로 만나게 했습니다.</p>
+  <div class="grid" style="grid-template-columns:1fr 1.15fr;gap:9mm">
+    <div>
+      <div class="pr"><div class="k">문제</div><div>학생들은 대면 만남을 원하지만, 커뮤니티와 알림은 <b>실제 만남으로 이어지지 않았습니다.</b></div></div>
+      <div class="card" style="padding:4mm 5mm">
+        <div class="stat2" style="margin:0">
+          <div><div class="v">94.6%</div><div class="k">대면 네트워킹 선호</div></div>
+          <div><div class="v">69.1%</div><div class="k">익명 커뮤니티<br>네트워킹 미사용</div></div>
+          <div><div class="v">74.4%</div><div class="k">알림은 보지만<br>참여하지 않음</div></div>
+        </div>
+      </div>
+      <div class="pr" style="margin-top:4mm"><div class="k">해결</div><div>근처 학생과 함께하는 <b>GPS 미션</b> + 기업·소상공인이 미션을 의뢰하는 양면 플랫폼</div></div>
+    </div>
+    <div>
+      <div class="ph" style="height:92mm"><img src="img/hylo_proto1.jpg"></div>
+      <div class="cap">Figma 앱 프로토타입: 데일리 미션 (학생용)</div>
+    </div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 10 HYLO B -->
+<section id="p18" class="page" style="--z:1.12">
+  <div class="head2 s">
+    <div><div class="kk">PART 2 · AI 서비스 기획</div><h1>HYLO <span class="pn">(2/2)</span></h1><p class="lead2">설문 분석에서 AI 인터뷰 미션, 유저 테스트 설계까지</p></div>
+    <div class="pill">2025년 1학기 · 12주</div>
+  </div>
+  <p class="hm">AI는 기업이 <em>학생 의견을 빠르게 읽도록</em> 돕는 곳에 배치했습니다.</p>
+  <div class="grid g3" style="gap:7mm"><div><h3 class="ct" style="margin-top:0">공감: 설문 설계·분석</h3><p class="sm">재학생 55명 설문과 5Whys로 핵심 문제 4개를 정의했습니다.</p></div><div><h3 class="ct" style="margin-top:0">AI 인터뷰 미션 기획</h3><p class="sm">학생 음성 응답을 <b>STT → 키워드 요약·감정 분석 리포트</b>로 기업에 제공합니다.</p></div><div><h3 class="ct" style="margin-top:0">유저 테스트 계획</h3><p class="sm">학생·소상공인별 리커트 문항과 회고 질문(RTA)을 설계했습니다.</p></div></div>
+  <div class="grid g2" style="gap:6mm;margin-top:6mm"><div><div class="ph" style="height:72mm"><img src="img/hylo_ai.jpg"></div><div class="cap">AI 인터뷰 미션 기획</div></div><div><div class="ph" style="height:72mm"><img src="img/hylo_proto2.jpg"></div><div class="cap">기업·소상공인용 미션 등록 프로토타입</div></div></div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 13 PICKUP -->
+<section id="p19" class="page" style="--z:1.12">
+  <div class="head2 s">
+    <div><div class="kk">PART 2 · AI 서비스 기획</div><h1>픽업 플레이</h1><p class="lead2">미취학 아동 픽업형 모빌리티 놀이터</p><div class="meta"><span class="tag">현대자동차그룹 제로원 창업 해커톤 · 3인 팀</span></div></div>
+    <div class="pill">2025.04</div>
+  </div>
+  <p class="hm">아이 픽업과 퇴근 전 돌봄 공백을 <em>이동 중 AI 맞춤 학습</em>으로 함께 풀었습니다.</p>
+  <div class="grid" style="grid-template-columns:.8fr 1.2fr;gap:8mm">
+    <div>
+      <div class="pr"><div class="k">문제</div><div>맞벌이 가정은 아이 픽업과 퇴근 전 돌봄이 모두 필요합니다.</div></div>
+      <div class="pr"><div class="k">해결</div><div>학원 셔틀 기반 픽업 모빌리티에 <b>태블릿 AI 맞춤 학습 콘텐츠</b>를 결합하고 부모 앱과 연동</div></div>
+      <div class="pr"><div class="k">BM</div><div>B2C·B2B·지자체 진입 전략, 구독 수익 모델</div></div>
+    </div>
+    <div>
+      <div class="ph" style="height:92mm"><img src="img/pk_app.jpg"></div>
+      <div class="cap">부모 앱 화면 설계</div>
+    </div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- CO A -->
+<section id="p20" class="page" style="--z:1.12">
+  <div class="head2">
+    <div>
+      <div class="kk">PART 2 · AI 서비스 기획</div>
+      <h1>CoAware <span class="pn">(1/3)</span></h1>
+      <p class="lead2">팀 회의 음성을 분석해 개인별 피드백을 주는 AI 서비스</p>
+      <div class="meta"><span class="tag a">AI 피드백 시스템 기획</span><span class="tag">6인 공동 연구</span><span class="tag a">학술대회 우수 포스터 최우수상</span></div>
+    </div>
+    <div class="period"><div class="pl">수행 기간</div><div class="pv">2025</div><div class="ps">2025.11 추계공동학술대회 발표</div></div>
+  </div>
+  <p class="hm">AI는 분석과 초안까지, <em>전달 전 판단은 사람이</em> 하도록 흐름을 설계했습니다.</p>
+  <div class="grid" style="grid-template-columns:1fr 1fr;gap:10mm">
+    <div>
+      <div class="pr"><div class="k">문제</div><div>토의 후 참여자는 자신의 참여와 감정을 돌아볼 근거가 없고, 교사 한 명이 모든 팀을 관찰하기도 어렵습니다.</div></div>
+      <div class="pr"><div class="k">해결</div><div>참여자별 음성을 분석해 <b>참여·상호작용·감정 지표</b>를 만들고, LLM이 개인별 성찰 리포트를 작성하는 웹 서비스입니다.</div></div>
+      <div class="pr"><div class="k">결과</div><div>웹 프로토타입 구현, 학술대회 <b>우수 포스터 최우수상</b></div></div>
+    </div>
+    <div>
+      <div class="lbl">시스템 흐름</div>
+      <div class="flow">
+        <div><b>1 · 입력</b>참여자별 음성 파일 업로드 → Whisper로 전사</div>
+        <div><b>2 · 구조화</b>전체 발화를 문장 객체로 만들고 시간순 정렬</div>
+        <div><b>3 · 분석</b>문장별 음향 분석(librosa·parselmouth)과 발화 의도 분석(Cosine Similarity)</div>
+        <div><b>4 · 생성</b>분석 결과를 문장 객체에 묶어 OpenAI LLM에 전달, 피드백과 통계 시각화 생성</div>
+        <div class="on"><b>5 · 검토와 전달</b>교사 검토를 거친 뒤 참여자에게 피드백 전달</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- CO B -->
+<section id="p21" class="page" style="--z:1.12">
+  <div class="head2 s">
+    <div><div class="kk">PART 2 · AI 서비스 기획</div><h1>CoAware <span class="pn">(2/3)</span></h1><p class="lead2">음성에서 뽑은 지표를 참여자용 성찰 리포트로</p></div>
+    <div class="pill">2025 · 최우수상</div>
+  </div>
+  <p class="hm">음성 데이터를 <em>읽을 수 있는 지표와 다음 행동</em>으로 바꿨습니다.</p>
+  <div class="grid" style="grid-template-columns:.6fr 1.4fr;gap:8mm">
+    <div>
+      <h3 class="ct" style="margin-top:0">행동 지표</h3>
+      <p class="sm">발화 시간·횟수, 침묵, 응답 시간, 발화 의도</p>
+      <h3 class="ct">감정 지표</h3>
+      <p class="sm">피치·강도·속도로 감정을 라벨링하고 변화를 시각화</p>
+      <h3 class="ct">피드백 설계 원칙</h3>
+      <p class="sm">결과보다 시도를 짚고, 회차별로 누적해 보여줍니다.</p>
+    </div>
+    <div>
+      <div class="ph" style="height:auto;padding:0;overflow:hidden"><img src="img/ca_report.jpg" style="width:100%;height:auto;display:block"></div>
+      <div class="cap">참여자 성찰 리포트 · 참여 양상 지표와 LLM 피드백</div>
+    </div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- CO C -->
+<section id="p22" class="page" style="--z:1.12">
+  <div class="head2 s">
+    <div><div class="kk">PART 2 · AI 서비스 기획</div><h1>CoAware <span class="pn">(3/3)</span></h1><p class="lead2">AI가 추리고, 사람이 판단하는 관리자 화면</p></div>
+    <div class="pill">2025 · 최우수상</div>
+  </div>
+  <p class="hm">AI가 먼저 볼 사람을 추리고, <em>최종 판단은 교사가</em> 하도록 화면을 설계했습니다.</p>
+  <div class="grid" style="grid-template-columns:1.4fr .6fr;gap:8mm">
+    <div>
+      <div class="ph" style="height:auto;padding:0;overflow:hidden"><img src="img/ca_teacher.jpg" style="width:100%;height:auto;display:block"></div>
+      <div class="cap">교사용 대시보드 · 참여·상호작용·감정 분포와 집중 관리 포인트</div>
+    </div>
+    <div>
+      <h3 class="ct" style="margin-top:0">이상치 중심으로 보여주기</h3>
+      <p class="sm">분포에서 벗어난 참여자를 먼저 보여줍니다.</p>
+      <h3 class="ct">리포트 요소를 사람이 고르기</h3>
+      <p class="sm">AI 결과를 그대로 보내지 않고, 교사가 요소를 고릅니다.</p>
+      <h3 class="ct">개인에서 팀으로</h3>
+      <p class="sm">팀 평균 지표로 팀의 협력 방식도 돌아봅니다.</p>
+    </div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 6 WON A -->
+<section id="p23" class="page" style="--z:1.12">
+  <div class="head2">
+    <div>
+      <div class="kk">PART 2 · AI 서비스 기획</div>
+      <h1>커리어WON케어 <span class="pn">(1/2)</span></h1>
+      <p class="lead2">이직의 금융 업무를 한 번에 챙기는 우리WON뱅킹 AI 서비스</p>
+      <div class="meta"><span class="tag a">AI 에이전트 서비스 기획</span><span class="tag">우리은행 X SSAFY 아이디어 경진대회</span><span class="tag">팀 도로롱 도로롱</span><span class="tag a">장려상</span></div>
+    </div>
+    <div class="period"><div class="pl">수행 기간</div><div class="pv">2026</div><div class="ps">SSAFY 16기 · 경진대회</div></div>
+  </div>
+  <p class="hm">AI는 정리, 계산은 규칙, <em>결정은 고객</em>이 하도록 역할을 나눴습니다.</p>
+  <div class="grid" style="grid-template-columns:1fr 1.15fr;gap:9mm">
+    <div>
+      <div class="pr"><div class="k">문제</div><div>이직하면 퇴직급여·IRP·급여계좌·자동이체가 <b>한꺼번에 바뀌지만, 처리 경로는 4곳</b>으로 흩어지고 순서 판단은 고객 몫입니다.</div></div>
+      <div class="pr"><div class="k">해결</div><div>상황 진단부터 사후 관리까지 AI가 할 일을 정리하고, <b>고객이 최종 결정</b>하는 서비스</div></div>
+      <div class="pr"><div class="k">타깃</div><div>30~40대 경력 이직자<br>(2026 상반기 퇴직연금 이전액 6.9조 원)</div></div>
+    </div>
+    <div>
+      <div class="ph" style="height:92mm"><img src="img/won_3.jpg"></div>
+      <div class="cap">AI가 정리하고 고객이 결정하는 서비스 구조</div>
+    </div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 6 WON B -->
+<section id="p24" class="page" style="--z:1.12">
+  <div class="head2 s">
+    <div><div class="kk">PART 2 · AI 서비스 기획</div><h1>커리어WON케어 <span class="pn">(2/2)</span></h1><p class="lead2">고객 여정에서 기능, 검증 지표까지</p></div>
+    <div class="pill">2026 · 장려상</div>
+  </div>
+  <p class="hm">감정이 가장 낮은 순간에 기능을 두고, <em>실제로 잴 수 있는 지표</em>로 검증 계획을 세웠습니다.</p>
+  <div class="grid g3" style="gap:7mm"><div><h3 class="ct" style="margin-top:0">고객 여정 지도</h3><p class="sm">감정이 가장 낮은 퇴사·입사 구간(MOT)에 기능을 배치했습니다.</p></div><div><h3 class="ct" style="margin-top:0">6가지 핵심 기능 화면</h3><p class="sm">진단 → 체크리스트 → 연결 → 비교 → 실행 → 알림.<br>실행 직전에는 고객 승인을 거칩니다.</p></div><div><h3 class="ct" style="margin-top:0">사업 효과와 검증 지표</h3><p class="sm">업무 완료율, 퇴직연금 신규 유입, 급여계좌 6개월 유지율로 검증합니다.</p></div></div>
+  <div class="grid g2" style="gap:6mm;margin-top:6mm"><div><div class="ph" style="height:72mm"><img src="img/won_2.jpg"></div><div class="cap">고객 여정 지도</div></div><div><div class="ph" style="height:72mm"><img src="img/won_4.jpg"></div><div class="cap">6가지 핵심 기능 화면</div></div></div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 14 EDU -->
+<section id="p25" class="page" style="--z:1.12">
+  <div class="head2">
+    <div>
+      <div class="kk">전공 역량</div>
+      <h1>전공 역량</h1>
+      <p class="lead2">정보시스템학 제2전공으로 시스템 분석·설계와 개발·데이터를 배웠습니다</p>
+      <div class="meta"><span class="tag a">정보시스템학과 제2전공 36학점</span><span class="tag">평점 4.28 / 4.5 · Summa Cum Laude</span></div>
+    </div>
+    <div class="period"><div class="pl">한양대학교</div><div class="pv">2021.03 – 2026.02</div><div class="ps">교육공학과 · 정보시스템학과 졸업</div></div>
+  </div>
+  <p class="hm">시스템을 분석·설계하는 방법을 전공으로 배우고, <em>프로젝트에서 바로</em> 썼습니다.</p>
+  <div class="lbl">정보시스템학과 이수 과목</div>
+  <table class="t crs">
+        <tr><td style="width:30mm"><b>시스템 기획·설계</b></td><td>정보시스템분석 · 정보시스템설계 · ERP시스템 · 시스템감리론 · IT프로젝트관리론 · 정보시스템학종합설계2</td></tr>
+        <tr><td><b>개발·데이터</b></td><td>웹시스템프로그래밍2 · 데이터베이스시스템 · 객체지향프로그래밍-JAVA · 전산학개론 · 확률및통계</td></tr>
+        <tr><td><b>AI · 해외 수학</b></td><td>Algorithmic Thinking · Human–AI Collaboration <span class="sm">(MCI, 2025.02)</span></td></tr>
+        <tr><td><b>관련 과목</b></td><td>교육공학데이터분석 · 인공지능과기계학습 · 이러닝설계론 · 이러닝개발</td></tr>
+      </table>
+  <div class="lbl" style="margin-top:7mm">수업에서 프로젝트로</div>
+  <div class="grid g3" style="gap:6mm">
+      <div class="card" style="min-height:30mm"><h3>정보시스템분석·설계 → HY-LMS</h3><p class="sm">요구사항 30개, 화면 68개, 39개 테이블을 추적표로 연결</p></div>
+      <div class="card" style="min-height:30mm"><h3>IT프로젝트관리론 → Miracle Play</h3><p class="sm">리텐션 목표로 MVP 개선 방향과 AS-IS/TO-BE 화면 설계</p></div>
+      <div class="card" style="min-height:30mm"><h3>확률및통계 → OKR 플랫폼</h3><p class="sm">퇴사 리뷰 데이터를 회귀 분석해 플랫폼 기획의 근거로 사용</p></div></div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 14 EXCHANGE -->
+<section id="p26" class="page" style="--z:1.12">
+  <div class="head2 s"><div><div class="kk">전공 역량</div><h1>Algorithmic Thinking</h1><p class="lead2">MCI The Entrepreneurial School 해외 수학 · 정보시스템학과 전공 과목 · 개인 포트폴리오</p></div><div class="pill">2025.02</div></div>
+  <p class="hm">제약을 먼저 정의하고, 막히면 범위를 바꿔 다시 찾는 <em>문제 해결 방식</em>을 익혔습니다.</p>
+  <div class="grid" style="grid-template-columns:1.1fr .9fr;gap:10mm">
+    <div><div class="lbl">다룬 문제와 전략</div><table class="t" style="margin-bottom:4mm">
+        <tr><td style="width:24mm"><b>슬라이딩 퍼즐</b></td><td>맨해튼 거리로 전체 거리를 가장 줄이는 탐욕 휴리스틱</td></tr>
+        <tr><td><b>스도쿠</b></td><td>제약으로 후보를 지우고, 막히면 백트래킹</td></tr>
+        <tr><td><b>루미큐브</b></td><td>규칙을 제약으로 정의, 가지치기 탐색 + 미니맥스</td></tr>
+        <tr><td><b>나이트 투어</b></td><td>Warnsdorff 규칙과 상태 표현</td></tr>
+        <tr><td><b>피보나치</b></td><td>중복 계산을 저장해 반복 계산으로 개선</td></tr>
+      </table></div>
+    <div><div class="lbl">서비스 기획으로 이어진 지점</div><div class="card" style="background:var(--acc2)"><p class="sm">기획에서도 조건과 제약을 먼저 나눕니다.<br>커리어WON케어에서 계산은 규칙에, 정리는 AI에 맡긴 것도 같은 방식입니다.</p></div></div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 14 HAI -->
+<section id="p27" class="page" style="--z:1.12">
+  <div class="head2 s"><div><div class="kk">전공 역량</div><h1>Human–AI Collaboration</h1><p class="lead2">MCI The Entrepreneurial School 해외 수학 · 정보시스템학과 전공 과목 · 다국적 4인 팀</p></div><div class="pill">2025.02</div></div>
+  <p class="hm">사람과 AI가 <em>일을 나누는 방식</em>을 50분 교육 모듈로 설계했습니다.</p>
+  <div class="grid" style="grid-template-columns:.8fr 1.2fr;gap:10mm">
+    <div><div class="pr"><div class="k">대상</div><div>생성형 AI를 쓰는 대학생·대학원생</div></div><div class="pr"><div class="k">개념</div><div>Augmentation · Delegation · Hybrid</div></div><div class="pr"><div class="k">실습</div><div>프롬프트 전략 퀴즈, 논문 AI 도구(Petal)</div></div><div class="pr"><div class="k">마무리</div><div>AI 사용을 밝히는 <b>Transparency Statement</b></div></div></div>
+    <div><div class="ph" style="height:92mm"><img src="img/hai_outline.jpg"></div><div class="cap">전체 프로그램 구성</div></div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
+
+<!-- 15 CLOSING -->
+<section id="p28" class="page" style="background:var(--navy);color:#fff">
+  <div style="position:absolute;left:20mm;top:58mm;right:20mm">
+    <div style="font-size:9pt;letter-spacing:.2em;font-weight:600;color:#9aa6ff">THANK YOU</div>
+    <div style="font-size:24pt;font-weight:800;letter-spacing:-0.03em;line-height:1.35;margin-top:5mm">문제를 정의하는 기획자이자,<br>그 답을 프로토타입으로 빠르게 확인하는 기획자가 되겠습니다.</div>
+  </div>
+  <div style="position:absolute;left:20mm;bottom:22mm;font-size:9.5pt;line-height:2;color:#c9cfe0">
+    <b style="color:#fff">정은서</b> · AI Service Planner<br>
+    jes107444@gmail.com
+  </div>
+</section>
+
+
+</div>
+<script>
+(function(){function fit(){var w=document.documentElement.clientWidth,pw=1123,f=Math.min(1,(w-16)/pw);document.documentElement.style.setProperty('--fit',f)}fit();addEventListener('resize',fit)})();
+</script>
+</body>
+</html>

@@ -227,3 +227,13 @@ footer {
   .grid { grid-template-columns: 1fr; }
   .flow i { width: 10px; }
 }
+
+/* 기획 섹션 */
+.sub { color: var(--muted); font-weight: 600; margin: 28px 0 14px; }
+.section h2 + .sub { margin-top: -8px; }
+.list { list-style: none; padding: 0; margin: 0; }
+.list li { padding: 8px 0; border-bottom: 1px solid var(--line); color: var(--text); }
+.list li b { display: inline-block; min-width: 92px; color: var(--muted); font-weight: 600; }
+.stack.awards { grid-template-columns: 1fr 1fr; }
+.stack.awards > div:last-child { grid-column: 1 / -1; }
+@media (max-width: 720px) { .stack.awards { grid-template-columns: 1fr; } }
