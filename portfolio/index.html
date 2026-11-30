@@ -12,6 +12,8 @@
 @font-face{font-family:P;src:url(fonts/Pretendard-Bold.woff2);font-weight:700}
 @font-face{font-family:P;src:url(fonts/Pretendard-ExtraBold.woff2);font-weight:800}
 @page{size:297mm 210mm;margin:0}
+.code{background:#0f1730;color:#e6e9f2;border-radius:2.5mm;padding:4.5mm 5mm;font:7.6pt/1.6 "SFMono-Regular",Menlo,Consolas,monospace;white-space:pre;overflow:hidden}
+.code .c{color:#8a96b8}.code .s{color:#9ee6b8}
 :root{--ink:#121722;--sub:#4a5263;--mute:#8a92a3;--line:#e3e7ef;--soft:#f4f6fb;--acc:#3552f2;--acc2:#e9edff;--ok:#0f8a6a;--warm:#f25c3b}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:#fff}
@@ -201,7 +203,7 @@ html,body{background:#e8eaef}
     <div style="font-size:16pt;font-weight:600;line-height:1.5;margin-top:8mm;max-width:190mm;letter-spacing:-0.02em">사용자의 문제를 정의하고,<br>AI로 풀 수 있는지 <span style="color:#8ea0ff">프로토타입으로 검증하는</span> 서비스 기획자입니다.</div>
   </div>
   <div style="position:absolute;left:20mm;right:20mm;bottom:20mm;display:flex;justify-content:space-between;align-items:flex-end;font-size:8.6pt;color:#c9cfe0;line-height:1.8">
-    <div>SSAFY 16기 · Python 백엔드 &amp; AI 서비스<br>한양대학교 교육공학과 · 정보시스템학과(다중전공)</div>
+    <div>SSAFY 16기 · Python 트랙<br>한양대학교 교육공학과 · 정보시스템학과(제2전공)</div>
     <div style="text-align:right">jes107444@gmail.com</div>
   </div>
   <svg style="position:absolute;right:20mm;top:20mm" width="150" height="150" viewBox="0 0 150 150" fill="none">
@@ -219,7 +221,7 @@ html,body{background:#e8eaef}
   <div class="grid g3" style="gap:5mm">
     <div class="card" style="padding:5mm 6mm"><div class="num" style="font-size:22pt">01</div><h3 style="margin-top:2mm;font-size:11pt">문제를 숫자로 정의</h3><p class="sm">설문·인터뷰·페르소나·5Whys로 사용자 문제를 구체화합니다.<br>HYLO에서는 재학생 설문으로 "알림은 보지만 참여하지 않는" 74.4%를 찾아 기획의 출발점으로 삼았습니다.</p></div>
     <div class="card" style="padding:5mm 6mm"><div class="num" style="font-size:22pt">02</div><h3 style="margin-top:2mm;font-size:11pt">AI가 맡을 일과 맡지 않을 일을 설계</h3><p class="sm">AI에게 모든 걸 맡기지 않고 역할을 나눕니다.<br>커리어WON케어에서는 AI가 상황 진단과 업무 정리를, 규칙 엔진이 계산을 맡고, 거래 실행은 고객 승인을 거치게 설계했습니다.</p></div>
-    <div class="card" style="padding:5mm 6mm"><div class="num" style="font-size:22pt">03</div><h3 style="margin-top:2mm;font-size:11pt">검증하고, 전달하기</h3><p class="sm">Figma 프로토타입과 검증 지표로 아이디어를 확인합니다.<br>알고리즘랩스에서는 비전공 고객에게 노코드 AI 플랫폼을 전달해 만족도 4.9/5.0을 받았습니다.</p></div>
+    <div class="card" style="padding:5mm 6mm"><div class="num" style="font-size:22pt">03</div><h3 style="margin-top:2mm;font-size:11pt">검증하고, 전달하기</h3><p class="sm">Figma 프로토타입과 검증 지표로 아이디어를 확인합니다.<br>알고리즘랩스에서는 현대모비스·기아 등 기업 AI 교육 과정 10개 이상을 기획·운영했습니다.</p></div>
   </div>
   <div class="lbl" style="margin-top:7mm">Skills</div>
   <div class="grid g3" style="gap:5mm">
@@ -241,9 +243,10 @@ html,body{background:#e8eaef}
       </table>
       <div class="lbl">경력 · 활동</div>
       <table class="t">
-        <tr><td style="width:28mm;color:var(--mute)">2026</td><td><b>SSAFY 16기</b> · Python 백엔드 &amp; AI 서비스 과정</td></tr>
+        <tr><td style="width:28mm;color:var(--mute)">2026</td><td><b>SSAFY 16기</b> · Python 트랙</td></tr>
         <tr><td style="color:var(--mute)">2025.03 – 06</td><td><b>비즈니스프로젝트학기제 NewBiz Lab</b> · HYLO 기획</td></tr>
         <tr><td style="color:var(--mute)">2025.02</td><td><b>MCI The Entrepreneurial School</b> 해외 수학</td></tr>
+        <tr><td style="color:var(--mute)">2024 상반기</td><td><b>SK이노베이션</b> · 리더십 진단 분석·AI 가이드 제작 인턴</td></tr>
         <tr><td style="color:var(--mute)">2024 상반기</td><td><b>알고리즘랩스</b> · AI 서비스 교육 기획·운영 인턴</td></tr>
         <tr><td style="color:var(--mute)">2023 – 2024</td><td><b>IT 연합 동아리 UMC 5기</b> · PM, '썰매' MVP 배포</td></tr>
       </table>
@@ -276,17 +279,18 @@ html,body{background:#e8eaef}
     <tr><th style="width:62mm">프로젝트</th><th style="width:30mm">기간</th><th style="width:30mm">역할</th><th>핵심</th><th style="width:10mm;text-align:right">p.</th></tr>
     <tr class="ph"><td colspan="5"><span>Part 1</span> 서비스 기획 · PM</td></tr>
     <tr><td><b>HY-LMS 개선 기획</b></td><td>2023.03 – 06</td><td>PM · 디자이너</td><td>요구사항 30·화면 68·DB 39 추적 설계, 아키텍처, AI 챗봇 기획</td><td class="p">6</td></tr>
-    <tr><td><b>목표관리(OKR) 플랫폼 기획</b></td><td>2023</td><td>팀장</td><td>퇴사 리뷰 크롤링·회귀 분석으로 원인 도출 → 플랫폼 기획</td><td class="p">10</td></tr>
-    <tr><td><b>Miracle Play MVP 개선</b></td><td>2023.09 – 12</td><td>팀원</td><td>리텐션 목표 개선 방향, AS-IS/TO-BE 화면·DB 설계</td><td class="p">11</td></tr>
-    <tr><td><b>썰매(Survey Mate)</b></td><td>2023.11 – 2024</td><td>PM · 9인 팀</td><td>문제 정의부터 MVP 배포까지, 아이디어톤 우수상</td><td class="p">12</td></tr>
+    <tr><td><b>목표관리(OKR) 플랫폼 기획</b></td><td>2023</td><td>팀장</td><td>현대자동차그룹 실무자 연계, 리뷰 상관·회귀 분석으로 원인 도출 → 플랫폼 기획</td><td class="p">10</td></tr>
+    <tr><td><b>Miracle Play MVP 개선</b></td><td>2023.09 – 12</td><td>팀원</td><td>리텐션 목표 개선 방향, AS-IS/TO-BE 화면·DB 설계</td><td class="p">12</td></tr>
+    <tr><td><b>썰매(Survey Mate)</b></td><td>2023.11 – 2024</td><td>PM · 9인 팀</td><td>문제 정의부터 MVP 배포까지, 아이디어톤 우수상</td><td class="p">13</td></tr>
     <tr class="ph"><td colspan="5"><span>Part 2</span> AI 서비스 기획</td></tr>
-    <tr><td><b>알고리즘랩스 인턴</b></td><td>2024 상반기</td><td>인턴</td><td>고객별 AI 활용 과정 약 20개 기획·운영, 만족도 4.9/5.0</td><td class="p">15</td></tr>
-    <tr><td><b>HYLO</b></td><td>2025.03 – 06</td><td>3인 팀</td><td>설문 분석, 양면 플랫폼 프로토타입, AI 인터뷰 분석 기획</td><td class="p">17</td></tr>
-    <tr><td><b>픽업 플레이</b></td><td>2025.04</td><td>3인 팀</td><td>AI 맞춤 학습 콘텐츠 결합 모빌리티, 수익 모델 설계</td><td class="p">19</td></tr>
-    <tr><td><b>CoAware</b></td><td>2025</td><td>6인 공동 연구</td><td>회의 음성 분석 → LLM 개인 피드백, 교사 검토 단계 설계, 최우수상</td><td class="p">20</td></tr>
-    <tr><td><b>커리어WON케어</b></td><td>2026</td><td>팀</td><td>고객 여정·AI 역할 분리·검증 지표 설계, 장려상</td><td class="p">23</td></tr>
+    <tr><td><b>알고리즘랩스 인턴</b></td><td>2024 상반기</td><td>인턴</td><td>현대모비스·기아 등 기업 AI 교육 과정 10개 이상 기획·운영</td><td class="p">16</td></tr>
+    <tr><td><b>SK이노베이션 인턴</b></td><td>2024 상반기</td><td>인턴</td><td>리더십 진단 분석, Claude API로 리더십 가이드 102건 자동 생성</td><td class="p">18</td></tr>
+    <tr><td><b>HYLO</b></td><td>2025.03 – 06</td><td>3인 팀</td><td>설문 분석, 양면 플랫폼 프로토타입, AI 인터뷰 분석 기획</td><td class="p">19</td></tr>
+    <tr><td><b>픽업 플레이</b></td><td>2025.04</td><td>3인 팀</td><td>AI 맞춤 학습 콘텐츠 결합 모빌리티, 수익 모델 설계</td><td class="p">21</td></tr>
+    <tr><td><b>CoAware</b></td><td>2025</td><td>6인 공동 연구</td><td>회의 음성 분석 → LLM 개인 피드백, 교사 검토 단계 설계, 최우수상</td><td class="p">22</td></tr>
+    <tr><td><b>커리어WON케어</b></td><td>2026</td><td>팀</td><td>고객 여정·AI 역할 분리·검증 지표 설계, 장려상</td><td class="p">25</td></tr>
     <tr class="ph"><td colspan="5"><span>+</span> 전공 역량</td></tr>
-    <tr><td><b>정보시스템학 제2전공 · 해외 수학</b></td><td>2021 – 2026</td><td>—</td><td>시스템 분석·설계, 개발·데이터, Algorithmic Thinking, Human–AI Collaboration</td><td class="p">25</td></tr>
+    <tr><td><b>정보시스템학 제2전공 · 해외 수학</b></td><td>2021 – 2026</td><td>—</td><td>시스템 분석·설계, 개발·데이터, Algorithmic Thinking, Human–AI Collaboration</td><td class="p">27</td></tr>
   </table>
   <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
 </section>
@@ -399,11 +403,11 @@ html,body{background:#e8eaef}
   <div class="head2">
     <div>
       <div class="kk">PART 1 · 서비스 기획·PM</div>
-      <h1>목표관리(OKR) 플랫폼 기획</h1>
+      <h1>목표관리(OKR) 플랫폼 기획 <span class="pn">(1/2)</span></h1>
       <p class="lead2">리뷰 데이터로 조기 퇴사 원인을 찾고, 해결 플랫폼을 기획하다</p>
-      <div class="meta"><span class="tag a">팀장</span><span class="tag">웹 크롤링</span><span class="tag">R 상관분석</span><span class="tag">Orange3 회귀분석</span><span class="tag">현대자동차 실무자 연계</span></div>
+      <div class="meta"><span class="tag a">팀장</span><span class="tag">웹 크롤링</span><span class="tag">R 상관분석</span><span class="tag">Orange3 회귀분석</span><span class="tag">현대자동차그룹 실무자 연계</span></div>
     </div>
-    <div class="period"><div class="pl">수행 기간</div><div class="pv">2023</div><div class="ps">교육공학회 실무자 발제 프로젝트</div></div>
+    <div class="period"><div class="pl">수행 기간</div><div class="pv">2023</div><div class="ps">현대자동차그룹 실무자 발제 프로젝트</div></div>
   </div>
   <p class="hm">감이 아닌 <em>퇴사자 리뷰 데이터</em>로 원인을 찾고, 그 원인을 푸는 플랫폼을 기획했습니다.</p>
   <div class="grid" style="grid-template-columns:1fr 1.15fr;gap:9mm">
@@ -423,9 +427,51 @@ html,body{background:#e8eaef}
   </div>
   <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
 </section>
+<section id="p11" class="page" style="--z:1.12">
+  <div class="head2 s">
+    <div><div class="kk">PART 1 · 서비스 기획·PM</div><h1>목표관리(OKR) 플랫폼 기획 <span class="pn">(2/2)</span></h1><p class="lead2">기업 만족도와 커리어 향상의 관계를 R로 분석</p></div>
+    <div class="pill">2023 · 현대자동차그룹 실무자 연계</div>
+  </div>
+  <p class="hm">직원 리뷰 평점에서 <em>기업 총점과 가장 관련이 큰 항목</em>을 찾았습니다.</p>
+  <div class="grid" style="grid-template-columns:.85fr 1.15fr;gap:9mm">
+    <div>
+      <div class="pr"><div class="k">가설</div><div>직원의 기업 만족도(총점)는 <b>커리어 향상</b> 점수와 상관이 있고, 커리어 향상을 높게 평가할수록 기업 점수도 높다.</div></div>
+      <div class="pr"><div class="k">데이터</div><div>직장인 익명 커뮤니티의 현대자동차 리뷰. 기업 총점과 커리어 향상, 업무와 삶의 균형, 급여 및 복지, 사내문화, 경영진 평점</div></div>
+      <div class="pr"><div class="k">분석</div><div>R로 항목 간 상관 행렬을 구하고 총점과의 상관이 큰 순서로 정렬한 뒤, Orange3 회귀분석으로 영향력을 확인했습니다.</div></div>
+      <div class="pr"><div class="k">결과</div><div><b>커리어 향상</b>이 기업 총점과 가장 관련이 컸고, 이것이 목표관리(OKR) 플랫폼 기획의 근거가 됐습니다.</div></div>
+    </div>
+    <div>
+      <pre class="code"><span class="c"># 필요한 라이브러리 로드</span>
+library(readxl)
+library(ggplot2)
+
+<span class="c"># 엑셀 파일 읽기</span>
+df &lt;- read_excel(<span class="s">"전직원 리스트.xlsx"</span>)
+
+<span class="c"># 비수치형 열을 수치형으로 변환</span>
+df$<span class="s">'점수'</span> &lt;- as.numeric(df$<span class="s">'점수'</span>)
+df$<span class="s">'커리어향상'</span> &lt;- as.numeric(df$<span class="s">'커리어향상'</span>)
+df$<span class="s">'업무와 삶의 균형'</span> &lt;- as.numeric(df$<span class="s">'업무와 삶의 균형'</span>)
+df$<span class="s">'급여 및 복지'</span> &lt;- as.numeric(df$<span class="s">'급여 및 복지'</span>)
+df$<span class="s">'사내문화'</span> &lt;- as.numeric(df$<span class="s">'사내문화'</span>)
+df$<span class="s">'경영진'</span> &lt;- as.numeric(df$<span class="s">'경영진'</span>)
+
+<span class="c"># 상관 관계 행렬 계산</span>
+correlation_matrix &lt;- cor(df[c(<span class="s">'점수'</span>, <span class="s">'커리어향상'</span>, <span class="s">'업무와 삶의 균형'</span>,
+                               <span class="s">'급여 및 복지'</span>, <span class="s">'사내문화'</span>, <span class="s">'경영진'</span>)])
+
+<span class="c"># 상관 관계가 높은 순으로 열 이름 정렬</span>
+sorted_columns &lt;- names(df)[order(correlation_matrix[<span class="s">'점수'</span>, ],
+                                  decreasing = TRUE)]
+high_correlation_data &lt;- df[, sorted_columns]</pre>
+      <div class="cap">기업 총점과 항목별 평점의 상관분석 R 코드 (파일 경로만 줄임)</div>
+    </div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
 
 <!-- 12 MIRACLE -->
-<section id="p11" class="page" style="--z:1.12">
+<section id="p12" class="page" style="--z:1.12">
   <div class="head2 s">
     <div><div class="kk">PART 1 · 서비스 기획·PM</div><h1>Miracle Play MVP 개선</h1><p class="lead2">신규 유입과 리텐션을 위한 게임 플랫폼 개선</p><div class="meta"><span class="tag">IT프로젝트관리론 · 5인 팀</span></div></div>
     <div class="pill">2023년 2학기</div>
@@ -447,7 +493,7 @@ html,body{background:#e8eaef}
 </section>
 
 <!-- 8 SSEOLMAE A -->
-<section id="p12" class="page" style="--z:1.12">
+<section id="p13" class="page" style="--z:1.12">
   <div class="head2">
     <div>
       <div class="kk">PART 1 · 서비스 기획·PM</div>
@@ -474,7 +520,7 @@ html,body{background:#e8eaef}
 </section>
 
 <!-- 8 SSEOLMAE B -->
-<section id="p13" class="page" style="--z:1.12">
+<section id="p14" class="page" style="--z:1.12">
   <div class="head2 s">
     <div><div class="kk">PART 1 · 서비스 기획·PM</div><h1>썰매(Survey Mate) <span class="pn">(2/2)</span></h1><p class="lead2">신뢰 문제를 기능으로 풀고, 9명이 MVP까지 가게 하기</p></div>
     <div class="pill">2023 – 2024 · UMC 5기</div>
@@ -486,46 +532,52 @@ html,body{background:#e8eaef}
 </section>
 
 <!-- PART 2 -->
-<section id="p14" class="page dv">
+<section id="p15" class="page dv">
   <div class="dvn">Part 2</div>
   <h1 class="dvt">AI 서비스 기획</h1>
   <p class="dvd">AI가 해결의 핵심이 되는 서비스를 기획하고, 실제 고객에게 AI 제품을 전달한 경험</p>
-  <div class="dvl"><div class="dvi"><b>알고리즘랩스</b><span>노코드 AI 플랫폼 교육 기획·운영 인턴</span><em>2024 상반기</em></div><div class="dvi"><b>HYLO</b><span>GPS 미션 네트워킹 앱, AI 인터뷰 미션</span><em>2025.03 – 06</em></div><div class="dvi"><b>픽업 플레이</b><span>AI 학습 콘텐츠를 결합한 모빌리티</span><em>2025.04</em></div><div class="dvi"><b>CoAware</b><span>회의 음성 분석 AI 피드백 · 최우수상</span><em>2025</em></div><div class="dvi"><b>커리어WON케어</b><span>이직 금융 업무 AI 서비스 · 장려상</span><em>2026</em></div></div>
+  <div class="dvl"><div class="dvi"><b>알고리즘랩스</b><span>기업 AI 교육 과정 10개 이상 기획·운영 인턴</span><em>2024 상반기</em></div><div class="dvi"><b>SK이노베이션</b><span>리더십 진단 분석, AI 가이드 102건 자동 생성</span><em>2024 상반기</em></div><div class="dvi"><b>HYLO</b><span>GPS 미션 네트워킹 앱, AI 인터뷰 미션</span><em>2025.03 – 06</em></div><div class="dvi"><b>픽업 플레이</b><span>AI 학습 콘텐츠를 결합한 모빌리티</span><em>2025.04</em></div><div class="dvi"><b>CoAware</b><span>회의 음성 분석 AI 피드백 · 최우수상</span><em>2025</em></div><div class="dvi"><b>커리어WON케어</b><span>이직 금융 업무 AI 서비스 · 장려상</span><em>2026</em></div></div>
   <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
 </section>
 
 <!-- 7 ALGORITHMLABS A -->
-<section id="p15" class="page" style="--z:1.12">
+<section id="p16" class="page" style="--z:1.12">
   <div class="head2">
     <div>
       <div class="kk">PART 2 · AI 서비스 기획</div>
       <h1>알고리즘랩스 AI 서비스 교육 기획·운영 인턴 <span class="pn">(1/2)</span></h1>
-      <p class="lead2">노코드 AI 플랫폼을 고객이 실제로 쓰게 만들기</p>
+      <p class="lead2">현대자동차그룹 등 기업 현장의 AI·데이터 교육 과정 기획·운영</p>
       <div class="meta"><span class="tag a">AI 스타트업 알고리즘랩스</span><span class="tag">AI 서비스 교육 기획·운영 인턴</span><span class="tag">B2B · B2G</span></div>
     </div>
     <div class="period"><div class="pl">수행 기간</div><div class="pv">2024 상반기</div><div class="ps">현장실습 2024.03–06 포함 약 6개월</div></div>
   </div>
-  <p class="hm">비전공 고객이 AI 제품에서 <em>어디서 막히는지</em> 현장에서 반복해 확인했습니다.</p>
+  <p class="hm">6개월간 <em>기업 AI 교육 과정 10개 이상</em>을 기획하거나 운영했습니다.</p>
   <div class="grid" style="grid-template-columns:1fr 1.15fr;gap:9mm">
     <div>
-      <div class="pr"><div class="k">상황</div><div>노코드 AI 플랫폼 'AI Canvas'도 비전공 고객에게는 <b>여전히 어려운 기술</b>이었습니다.</div></div>
-      <div class="pr"><div class="k">역할</div><div>고객사별 활용 과정 기획, 실습 자료 제작, 고객 문의 대응</div></div>
+      <div class="pr"><div class="k">역할</div><div>과정 기획, 실습 자료 제작, 현장 운영과 고객 문의 대응</div></div>
+      <div class="pr"><div class="k">주요 과정</div><div><ul class="b" style="margin:0">
+        <li><b>기아</b> DT/AI 아카데미: No-code 데이터 분석 기획(PoC) 워크숍</li>
+        <li><b>현대모비스</b> 생성형 AI 실무 활용 워크숍</li>
+        <li><b>현대자동차 제조솔루션본부</b> Data Literacy 과정</li>
+        <li><b>전문건설공제조합</b> ChatGPT 업무 효율화 심화 과정</li>
+        <li><b>코웨이</b> 생성형 AI 데이터 분석 과정 등</li>
+      </ul></div></div>
       <div class="stat2">
-        <div><div class="v">약 20개</div><div class="k">동시에 기획·운영한<br>고객별 과정</div></div>
-        <div><div class="v">4.9</div><div class="k">교사 대상 과정<br>만족도 (5점)</div></div>
+        <div><div class="v">10개+</div><div class="k">6개월간 기획·운영한<br>교육 과정</div></div>
         <div><div class="v">4.5</div><div class="k">현대자동차 과정<br>평균 만족도 (5점)</div></div>
+        <div><div class="v">4.9</div><div class="k">교사 대상 과정<br>만족도 (5점)</div></div>
       </div>
     </div>
     <div>
       <div class="ph" style="height:92mm"><img src="img/alab_canvas.jpg"></div>
-      <div class="cap">고객사에 제안한 AI Canvas 활용 과정 제안서 중 플랫폼 화면 소개</div>
+      <div class="cap">기업 과정에서 사용한 노코드 AI 플랫폼(AI Canvas) 소개 자료</div>
     </div>
   </div>
   <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
 </section>
 
 <!-- 7 ALGORITHMLABS B -->
-<section id="p16" class="page" style="--z:1.12">
+<section id="p17" class="page" style="--z:1.12">
   <div class="head2 s">
     <div><div class="kk">PART 2 · AI 서비스 기획</div><h1>알고리즘랩스 AI 서비스 교육 기획·운영 인턴 <span class="pn">(2/2)</span></h1><p class="lead2">고객 데이터에 맞춘 실습과 수준별 커리큘럼</p></div>
     <div class="pill">2024 상반기 · 약 6개월</div>
@@ -535,9 +587,41 @@ html,body{background:#e8eaef}
   <div class="grid g2" style="gap:6mm;margin-top:6mm"><div><div class="ph" style="height:72mm"><img src="img/alab_ex.png"></div><div class="cap">고객 데이터 기반 AI 실습 자료</div></div><div><div class="ph" style="height:72mm"><img src="img/alab_review.jpg"></div><div class="cap">교사 대상 과정 수강 후기·만족도</div></div></div>
   <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
 </section>
+<section id="p18" class="page" style="--z:1.12">
+  <div class="head2">
+    <div>
+      <div class="kk">PART 2 · AI 서비스 기획</div>
+      <h1>SK이노베이션 리더십 진단 분석·AI 가이드 제작</h1>
+      <p class="lead2">리더십 진단 데이터를 분석하고, 생성형 AI API로 리더십 가이드를 자동 생성</p>
+      <div class="meta"><span class="tag a">SK이노베이션 인턴</span><span class="tag">Claude API</span><span class="tag">t-test</span><span class="tag">텍스트 마이닝</span><span class="tag">데이터 전처리</span></div>
+    </div>
+    <div class="period"><div class="pl">수행 기간</div><div class="pv">2024 상반기</div><div class="ps">인턴십</div></div>
+  </div>
+  <p class="hm">Claude API를 적용한 자동화로 <em>리더십 가이드 102건</em>을 만들었습니다.</p>
+  <div class="grid" style="grid-template-columns:1fr 1fr;gap:9mm">
+    <div>
+      <div class="pr"><div class="k">업무</div><div>생성형 AI 기반 리더십 진단 데이터 분석과 리더십 가이드 제작</div></div>
+      <div class="pr"><div class="k">방법</div><div>데이터 전처리, t-test, 텍스트 마이닝, <b>Claude API</b> 자동화, 엑셀·PPT 차트</div></div>
+      <div class="pr"><div class="k">산출물</div><div>리더십 가이드 102건, 리더십 개선 영역 인벤토리, 진단 분석 보고 자료</div></div>
+      <div class="stat2">
+        <div><div class="v">102건</div><div class="k">생성형 AI API로 만든<br>리더십 가이드</div></div>
+      </div>
+    </div>
+    <div>
+      <div class="flow">
+        <div><b>1 · 진단 데이터 정리</b>조직효과성 등 리더십 진단 데이터 전처리, 결과 리포트 정리</div>
+        <div><b>2 · 분석</b>t-test, 텍스트 마이닝으로 리더십 진단 분석, 인사이트 도출</div>
+        <div><b>3 · 콘텐츠 설계</b>가이드 콘텐츠 아이디어 제안, 리더십 개선 영역 인벤토리 개발</div>
+        <div class="on"><b>4 · AI 자동화</b>Claude API를 적용한 자동화로 리더십 가이드 102건 생성</div>
+        <div><b>5 · 보고</b>엑셀·PPT 차트로 분석 결과와 인사이트 보고</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>정은서 · AI Service Planner</span><span class="pg"></span></div>
+</section>
 
 <!-- 10 HYLO A -->
-<section id="p17" class="page" style="--z:1.12">
+<section id="p19" class="page" style="--z:1.12">
   <div class="head2">
     <div>
       <div class="kk">PART 2 · AI 서비스 기획</div>
@@ -569,7 +653,7 @@ html,body{background:#e8eaef}
 </section>
 
 <!-- 10 HYLO B -->
-<section id="p18" class="page" style="--z:1.12">
+<section id="p20" class="page" style="--z:1.12">
   <div class="head2 s">
     <div><div class="kk">PART 2 · AI 서비스 기획</div><h1>HYLO <span class="pn">(2/2)</span></h1><p class="lead2">설문 분석에서 AI 인터뷰 미션, 유저 테스트 설계까지</p></div>
     <div class="pill">2025년 1학기 · 12주</div>
@@ -581,7 +665,7 @@ html,body{background:#e8eaef}
 </section>
 
 <!-- 13 PICKUP -->
-<section id="p19" class="page" style="--z:1.12">
+<section id="p21" class="page" style="--z:1.12">
   <div class="head2 s">
     <div><div class="kk">PART 2 · AI 서비스 기획</div><h1>픽업 플레이</h1><p class="lead2">미취학 아동 픽업형 모빌리티 놀이터</p><div class="meta"><span class="tag">현대자동차그룹 제로원 창업 해커톤 · 3인 팀</span></div></div>
     <div class="pill">2025.04</div>
@@ -602,7 +686,7 @@ html,body{background:#e8eaef}
 </section>
 
 <!-- CO A -->
-<section id="p20" class="page" style="--z:1.12">
+<section id="p22" class="page" style="--z:1.12">
   <div class="head2">
     <div>
       <div class="kk">PART 2 · AI 서비스 기획</div>
@@ -634,7 +718,7 @@ html,body{background:#e8eaef}
 </section>
 
 <!-- CO B -->
-<section id="p21" class="page" style="--z:1.12">
+<section id="p23" class="page" style="--z:1.12">
   <div class="head2 s">
     <div><div class="kk">PART 2 · AI 서비스 기획</div><h1>CoAware <span class="pn">(2/3)</span></h1><p class="lead2">음성에서 뽑은 지표를 참여자용 성찰 리포트로</p></div>
     <div class="pill">2025 · 최우수상</div>
@@ -658,7 +742,7 @@ html,body{background:#e8eaef}
 </section>
 
 <!-- CO C -->
-<section id="p22" class="page" style="--z:1.12">
+<section id="p24" class="page" style="--z:1.12">
   <div class="head2 s">
     <div><div class="kk">PART 2 · AI 서비스 기획</div><h1>CoAware <span class="pn">(3/3)</span></h1><p class="lead2">AI가 추리고, 사람이 판단하는 관리자 화면</p></div>
     <div class="pill">2025 · 최우수상</div>
@@ -682,7 +766,7 @@ html,body{background:#e8eaef}
 </section>
 
 <!-- 6 WON A -->
-<section id="p23" class="page" style="--z:1.12">
+<section id="p25" class="page" style="--z:1.12">
   <div class="head2">
     <div>
       <div class="kk">PART 2 · AI 서비스 기획</div>
@@ -708,7 +792,7 @@ html,body{background:#e8eaef}
 </section>
 
 <!-- 6 WON B -->
-<section id="p24" class="page" style="--z:1.12">
+<section id="p26" class="page" style="--z:1.12">
   <div class="head2 s">
     <div><div class="kk">PART 2 · AI 서비스 기획</div><h1>커리어WON케어 <span class="pn">(2/2)</span></h1><p class="lead2">고객 여정에서 기능, 검증 지표까지</p></div>
     <div class="pill">2026 · 장려상</div>
@@ -720,7 +804,7 @@ html,body{background:#e8eaef}
 </section>
 
 <!-- 14 EDU -->
-<section id="p25" class="page" style="--z:1.12">
+<section id="p27" class="page" style="--z:1.12">
   <div class="head2">
     <div>
       <div class="kk">전공 역량</div>
@@ -747,7 +831,7 @@ html,body{background:#e8eaef}
 </section>
 
 <!-- 14 EXCHANGE -->
-<section id="p26" class="page" style="--z:1.12">
+<section id="p28" class="page" style="--z:1.12">
   <div class="head2 s"><div><div class="kk">전공 역량</div><h1>Algorithmic Thinking</h1><p class="lead2">MCI The Entrepreneurial School 해외 수학 · 정보시스템학과 전공 과목 · 개인 포트폴리오</p></div><div class="pill">2025.02</div></div>
   <p class="hm">제약을 먼저 정의하고, 막히면 범위를 바꿔 다시 찾는 <em>문제 해결 방식</em>을 익혔습니다.</p>
   <div class="grid" style="grid-template-columns:1.1fr .9fr;gap:10mm">
@@ -764,7 +848,7 @@ html,body{background:#e8eaef}
 </section>
 
 <!-- 14 HAI -->
-<section id="p27" class="page" style="--z:1.12">
+<section id="p29" class="page" style="--z:1.12">
   <div class="head2 s"><div><div class="kk">전공 역량</div><h1>Human–AI Collaboration</h1><p class="lead2">MCI The Entrepreneurial School 해외 수학 · 정보시스템학과 전공 과목 · 다국적 4인 팀</p></div><div class="pill">2025.02</div></div>
   <p class="hm">사람과 AI가 <em>일을 나누는 방식</em>을 50분 교육 모듈로 설계했습니다.</p>
   <div class="grid" style="grid-template-columns:.8fr 1.2fr;gap:10mm">
@@ -775,7 +859,7 @@ html,body{background:#e8eaef}
 </section>
 
 <!-- 15 CLOSING -->
-<section id="p28" class="page" style="background:var(--navy);color:#fff">
+<section id="p30" class="page" style="background:var(--navy);color:#fff">
   <div style="position:absolute;left:20mm;top:58mm;right:20mm">
     <div style="font-size:9pt;letter-spacing:.2em;font-weight:600;color:#9aa6ff">THANK YOU</div>
     <div style="font-size:24pt;font-weight:800;letter-spacing:-0.03em;line-height:1.35;margin-top:5mm">문제를 정의하는 기획자이자,<br>그 답을 프로토타입으로 빠르게 확인하는 기획자가 되겠습니다.</div>
